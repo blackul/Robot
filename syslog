@@ -1,0 +1,762 @@
+1757712643.937450: wpa_supplicant v2.0-devel_rtw_r25669.20171213
+1757712643.937624: define REALTEK_WIFI_VENDOR 
+
+1757712643.937707: random: Trying to read entropy from /dev/random
+1757712643.937766: Successfully initialized wpa_supplicant
+1757712643.937796: Initializing interface 'wlan0' conf '/mnt/data/wlan/wpa_supplicant.conf' driver 'nl80211' ctrl_interface '/var/run/wpa_supplicant' bridge 'N/A'
+1757712643.937843: Configuration file '/mnt/data/wlan/wpa_supplicant.conf' -> '/mnt/data/wlan/wpa_supplicant.conf'
+1757712643.937872: Reading configuration file '/mnt/data/wlan/wpa_supplicant.conf'
+1757712643.938102: ap_scan=1
+1757712643.938247: Priority group 0
+1757712643.938271:    id=0 ssid='Hata2'
+1757712643.939647: rfkill: Cannot open RFKILL control device
+1757712643.939681: nl80211: RFKILL status not available
+1757712643.940200: nl80211: no Using driver-based off-channel TX
+1757712643.940261: nl80211: interface wlan0 in phy phy0
+1757712643.940297: nl80211: Set mode ifindex 2 iftype 2 (STATION)
+1757712643.940422: nl80211: Subscribe to mgmt frames with non-AP handle 0xe76b0
+1757712643.940450: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712643.940468: nl80211: Register frame match - hexdump(len=2): 04 0a
+1757712643.940537: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712643.940557: nl80211: Register frame match - hexdump(len=2): 04 0b
+1757712643.940620: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712643.940640: nl80211: Register frame match - hexdump(len=2): 04 0c
+1757712643.940704: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712643.940725: nl80211: Register frame match - hexdump(len=2): 04 0d
+1757712643.940786: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712643.940806: nl80211: Register frame match - hexdump(len=6): 04 09 50 6f 9a 09
+1757712643.940873: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712643.940894: nl80211: Register frame match - hexdump(len=5): 7f 50 6f 9a 09
+1757712643.940961: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712643.940981: nl80211: Register frame match - hexdump(len=1): 06
+1757712643.941039: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712643.941058: nl80211: Register frame match - hexdump(len=2): 0a 07
+1757712643.941121: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712643.941140: nl80211: Register frame match - hexdump(len=2): 0a 11
+1757712643.941215: netlink: Operstate: linkmode=1, operstate=5
+1757712643.941547: nl80211: driver param='(null)'
+1757712643.941925: nl80211: Regulatory information - country=00
+1757712643.941953: nl80211: 2402-2472 @ 40 MHz
+1757712643.941971: nl80211: 2457-2482 @ 40 MHz
+1757712643.941988: nl80211: 2474-2494 @ 20 MHz
+1757712643.942004: nl80211: 5170-5250 @ 40 MHz
+1757712643.942020: nl80211: 5735-5835 @ 40 MHz
+1757712643.942065: nl80211: Added 802.11b mode based on 802.11g information
+1757712644.024543: wlan0: Own MAC address: 64:90:c1:1c:98:03
+1757712644.024661: wpa_driver_nl80211_set_key: ifindex=2 (wlan0) alg=0 addr=(nil) key_idx=0 set_tx=0 seq_len=0 key_len=0
+1757712644.024843: wpa_driver_nl80211_set_key: ifindex=2 (wlan0) alg=0 addr=(nil) key_idx=1 set_tx=0 seq_len=0 key_len=0
+1757712644.024959: wpa_driver_nl80211_set_key: ifindex=2 (wlan0) alg=0 addr=(nil) key_idx=2 set_tx=0 seq_len=0 key_len=0
+1757712644.025064: wpa_driver_nl80211_set_key: ifindex=2 (wlan0) alg=0 addr=(nil) key_idx=3 set_tx=0 seq_len=0 key_len=0
+1757712644.025143: wlan0: RSN: flushing PMKID list in the driver
+1757712644.025162: nl80211: Flush PMKIDs
+1757712644.025328: wlan0: Setting scan request: 0 sec 100000 usec
+1757712644.094552: TDLS: TDLS operation not supported by driver
+1757712644.094623: TDLS: Driver uses internal link setup
+1757712644.094706: WPS: Set UUID for interface wlan0
+1757712644.094804: WPS: UUID based on MAC address - hexdump(len=16): 58 86 3b c4 d4 56 5a 7e 9c f6 42 7e f1 28 79 f1
+1757712644.094939: EAPOL: SUPP_PAE entering state DISCONNECTED
+1757712644.094977: EAPOL: Supplicant port status: Unauthorized
+1757712644.094998: nl80211: Set supplicant port unauthorized for 00:00:00:00:00:00
+1757712644.095267: EAPOL: KEY_RX entering state NO_KEY_RECEIVE
+1757712644.095297: EAPOL: SUPP_BE entering state INITIALIZE
+1757712644.095317: EAP: EAP entering state DISABLED
+1757712644.095355: EAPOL: Supplicant port status: Unauthorized
+1757712644.095375: nl80211: Set supplicant port unauthorized for 00:00:00:00:00:00
+1757712644.095555: EAPOL: Supplicant port status: Unauthorized
+1757712644.095582: nl80211: Set supplicant port unauthorized for 00:00:00:00:00:00
+1757712644.100612: P2P: Own listen channel: 11
+1757712644.105195: P2P: Random operating channel: 81:1
+1757712644.105254: P2P: Add operating class 81
+1757712644.105283: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1757712644.109960: wlan0: Added interface wlan0
+1757712644.110020: wlan0: State: DISCONNECTED -> DISCONNECTED
+1757712644.110049: wpa_driver_nl80211_set_operstate: operstate 0->0 (DORMANT)
+1757712644.110071: netlink: Operstate: linkmode=-1, operstate=5
+1757712644.110132: Daemonize..
+1757712644.111602: random: Got 20/20 bytes from /dev/random
+1757712644.111984: RTM_NEWLINK: operstate=0 ifi_flags=0x1003 ([UP])
+1757712644.112083: RTM_NEWLINK, IFLA_IFNAME: Interface 'wlan0' added
+1757712644.112336: nl80211: if_removed already cleared - ignore event
+1757712644.125659: wlan0: State: DISCONNECTED -> SCANNING
+1757712644.125831: Scan SSID - hexdump_ascii(len=5):
+     48 61 74 61 32                                    Hata2           
+1757712644.125994: wlan0: Starting AP scan for wildcard SSID
+1757712644.126030: WPS: Building WPS IE for Probe Request
+1757712644.126082: WPS:  * Version (hardcoded 0x10)
+1757712644.126118: WPS:  * Request Type
+1757712644.126135: WPS:  * Config Methods (2148)
+1757712644.126152: WPS:  * UUID-E
+1757712644.126178: WPS:  * Primary Device Type
+1757712644.126214: WPS:  * RF Bands (1)
+1757712644.126233: WPS:  * Association State
+1757712644.126249: WPS:  * Configuration Error (0)
+1757712644.126265: WPS:  * Device Password ID (0)
+1757712644.126283: WPS:  * Manufacturer
+1757712644.126298: WPS:  * Model Name
+1757712644.126313: WPS:  * Model Number
+1757712644.126328: WPS:  * Device Name
+1757712644.126344: WPS:  * Version2 (0x20)
+1757712644.126410: P2P: * P2P IE header
+1757712644.126446: P2P: * Capability dev=21 group=00
+1757712644.126467: P2P: * Listen Channel: Regulatory Class 81 Channel 11
+1757712644.126507: wlan0: nl80211: scan request
+1757712644.127173: Scan requested (ret=0) - scan timeout 10 seconds
+1757712644.127335: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan0
+1757712644.127391: wlan0: nl80211: Scan trigger
+1757712644.308989: CTRL_IFACE monitor attached - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.096610: EAPOL: disable timer tick
+1757712645.096719: EAPOL: Supplicant port status: Unauthorized
+1757712645.096744: nl80211: Set supplicant port unauthorized for 00:00:00:00:00:00
+1757712645.428005: nl80211: Drv Event 42 (NL80211_CMD_REG_BEACON_HINT) received for wlan0
+1757712645.428089: nl80211: Regulatory beacon hint
+1757712645.428162: wlan0: Event CHANNEL_LIST_CHANGED (31) received
+1757712645.428699: nl80211: Regulatory information - country=00
+1757712645.428740: nl80211: 2402-2472 @ 40 MHz
+1757712645.428765: nl80211: 2457-2482 @ 40 MHz
+1757712645.428788: nl80211: 2474-2494 @ 20 MHz
+1757712645.428809: nl80211: 5170-5250 @ 40 MHz
+1757712645.428830: nl80211: 5735-5835 @ 40 MHz
+1757712645.428889: nl80211: Added 802.11b mode based on 802.11g information
+1757712645.428938: P2P: Add operating class 81
+1757712645.428979: P2P: Channels - hexdump(len=12): 01 02 03 04 05 06 07 08 09 0a 0b 0d
+1757712645.429067: P2P: Update channel list
+1757712645.429151: RTM_NEWLINK: operstate=0 ifi_flags=0x1003 ([UP])
+1757712645.429180: RTM_NEWLINK, IFLA_IFNAME: Interface 'wlan0' added
+1757712645.429301: nl80211: if_removed already cleared - ignore event
+1757712645.429356: nl80211: Drv Event 42 (NL80211_CMD_REG_BEACON_HINT) received for wlan0
+1757712645.429380: nl80211: Regulatory beacon hint
+1757712645.429405: wlan0: Event CHANNEL_LIST_CHANGED (31) received
+1757712645.429747: nl80211: Regulatory information - country=00
+1757712645.429808: nl80211: 2402-2472 @ 40 MHz
+1757712645.429833: nl80211: 2457-2482 @ 40 MHz
+1757712645.429853: nl80211: 2474-2494 @ 20 MHz
+1757712645.429874: nl80211: 5170-5250 @ 40 MHz
+1757712645.429894: nl80211: 5735-5835 @ 40 MHz
+1757712645.429954: nl80211: Added 802.11b mode based on 802.11g information
+1757712645.429978: P2P: Add operating class 81
+1757712645.429999: P2P: Channels - hexdump(len=12): 01 02 03 04 05 06 07 08 09 0a 0b 0d
+1757712645.430052: P2P: Update channel list
+1757712645.430133: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan0
+1757712645.430165: wlan0: nl80211: New scan results available
+1757712645.430218: wlan0: Event SCAN_RESULTS (3) received
+1757712645.430758: nl80211: Received scan results (20 BSSes)
+1757712645.430965: wlan0: BSS: Start scan result update 1
+1757712645.431017: wlan0: BSS: Add new id 0 BSSID 20:98:d8:2e:78:c9 SSID 'Arlen'
+1757712645.431051: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.431216: wlan0: BSS: Add new id 1 BSSID 20:98:d8:2e:78:c8 SSID ''
+1757712645.431254: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.431363: wlan0: BSS: Add new id 2 BSSID 8c:90:2d:ba:42:6a SSID 'Fenaida'
+1757712645.431404: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.431518: wlan0: BSS: Add new id 3 BSSID 8e:90:2d:aa:42:6a SSID ''
+1757712645.431554: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.431663: wlan0: BSS: Add new id 4 BSSID dc:51:93:a5:f0:4c SSID 'Home_2.4G'
+1757712645.431698: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.431805: wlan0: BSS: Add new id 5 BSSID d0:54:2d:10:b1:50 SSID 'Saurjan'
+1757712645.431840: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.431947: wlan0: BSS: Add new id 6 BSSID e4:4e:12:58:9a:8f SSID 'Saitina9'
+1757712645.431982: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.432087: wlan0: BSS: Add new id 7 BSSID 20:98:d8:21:1d:f3 SSID 'Hata2'
+1757712645.432122: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.432229: wlan0: BSS: Add new id 8 BSSID e4:4e:12:59:1e:2f SSID 'Kosaibaeva'
+1757712645.432266: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.432373: wlan0: BSS: Add new id 9 BSSID 4c:f2:bf:29:cc:1c SSID 'Home16'
+1757712645.432409: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.432515: wlan0: BSS: Add new id 10 BSSID 20:98:d8:36:52:ee SSID 'Ekaterina '
+1757712645.432551: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.432657: wlan0: BSS: Add new id 11 BSSID 20:98:d8:02:20:b1 SSID '26101996keti'
+1757712645.432693: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.432800: wlan0: BSS: Add new id 12 BSSID e4:90:10:0f:9e:48 SSID 'Ardager'
+1757712645.432836: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.432941: wlan0: BSS: Add new id 13 BSSID 4c:f2:bf:31:56:2c SSID 'Luza222'
+1757712645.432976: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.433082: wlan0: BSS: Add new id 14 BSSID ae:15:a2:a3:5d:bc SSID ''
+1757712645.433117: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.433242: wlan0: BSS: Add new id 15 BSSID 7e:02:51:9d:fb:e2 SSID '\xd0\xa2\xd0\xb0\xd0\xbc\xd0\xb0\xd1\x80\xd0\xb0'
+1757712645.433278: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.433409: wlan0: BSS: Add new id 16 BSSID 58:ea:1f:9a:be:ca SSID 'Home37 5G'
+1757712645.433446: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.433554: wlan0: BSS: Add new id 17 BSSID 5c:e9:31:dd:78:93 SSID 'TP-Link_7893'
+1757712645.433590: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.433708: wlan0: BSS: Add new id 18 BSSID 94:f9:17:f7:4c:58 SSID 'WIFI-4C58'
+1757712645.433744: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.433852: wlan0: BSS: Add new id 19 BSSID 58:95:d8:a1:b8:b6 SSID 'KZT 44'
+1757712645.433888: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.433984: BSS: last_scan_res_used=20/32 last_scan_full=0
+1757712645.434038: wlan0: New scan results available
+1757712645.434065: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.434295: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.434407: WPS: AP 8c:90:2d:ba:42:6a type 0 added
+1757712645.434529: WPS: AP dc:51:93:a5:f0:4c type 0 added
+1757712645.434567: WPS: AP d0:54:2d:10:b1:50 type 0 added
+1757712645.434603: WPS: AP e4:4e:12:58:9a:8f type 0 added
+1757712645.434637: WPS: AP 20:98:d8:21:1d:f3 type 0 added
+1757712645.434670: WPS: AP e4:4e:12:59:1e:2f type 0 added
+1757712645.434704: WPS: AP 4c:f2:bf:29:cc:1c type 0 added
+1757712645.434740: WPS: AP 20:98:d8:02:20:b1 type 0 added
+1757712645.434774: WPS: AP 4c:f2:bf:31:56:2c type 0 added
+1757712645.434810: WPS: AP 58:ea:1f:9a:be:ca type 0 added
+1757712645.434840: WPS: AP[0] 8c:90:2d:ba:42:6a type=0 tries=0 last_attempt=-1 sec ago blacklist=0
+1757712645.434868: WPS: AP[1] dc:51:93:a5:f0:4c type=0 tries=0 last_attempt=-1 sec ago blacklist=0
+1757712645.434895: WPS: AP[2] d0:54:2d:10:b1:50 type=0 tries=0 last_attempt=-1 sec ago blacklist=0
+1757712645.434921: WPS: AP[3] e4:4e:12:58:9a:8f type=0 tries=0 last_attempt=-1 sec ago blacklist=0
+1757712645.434947: WPS: AP[4] 20:98:d8:21:1d:f3 type=0 tries=0 last_attempt=-1 sec ago blacklist=0
+1757712645.434973: WPS: AP[5] e4:4e:12:59:1e:2f type=0 tries=0 last_attempt=-1 sec ago blacklist=0
+1757712645.435000: WPS: AP[6] 4c:f2:bf:29:cc:1c type=0 tries=0 last_attempt=-1 sec ago blacklist=0
+1757712645.435026: WPS: AP[7] 20:98:d8:02:20:b1 type=0 tries=0 last_attempt=-1 sec ago blacklist=0
+1757712645.435053: WPS: AP[8] 4c:f2:bf:31:56:2c type=0 tries=0 last_attempt=-1 sec ago blacklist=0
+1757712645.435079: WPS: AP[9] 58:ea:1f:9a:be:ca type=0 tries=0 last_attempt=-1 sec ago blacklist=0
+1757712645.435148: wlan0: Selecting BSS from priority group 0
+1757712645.435198: wlan0: 0: 20:98:d8:2e:78:c9 ssid='Arlen' wpa_ie_len=22 rsn_ie_len=20 caps=0x1431 level=-39
+1757712645.435228: wlan0:    skip - SSID mismatch
+1757712645.435266: wlan0: 1: 20:98:d8:2e:78:c8 ssid='' wpa_ie_len=0 rsn_ie_len=20 caps=0x1431 level=-43
+1757712645.435292: wlan0:    skip - SSID not known
+1757712645.435330: wlan0: 2: 8c:90:2d:ba:42:6a ssid='Fenaida' wpa_ie_len=0 rsn_ie_len=20 caps=0x1c31 level=-53 wps
+1757712645.435357: wlan0:    skip - SSID mismatch
+1757712645.435394: wlan0: 3: 8e:90:2d:aa:42:6a ssid='' wpa_ie_len=0 rsn_ie_len=20 caps=0xc31 level=-53
+1757712645.435420: wlan0:    skip - SSID not known
+1757712645.435458: wlan0: 4: dc:51:93:a5:f0:4c ssid='Home_2.4G' wpa_ie_len=0 rsn_ie_len=20 caps=0x1c31 level=-55 wps
+1757712645.435484: wlan0:    skip - SSID mismatch
+1757712645.435522: wlan0: 5: d0:54:2d:10:b1:50 ssid='Saurjan' wpa_ie_len=0 rsn_ie_len=20 caps=0x31 level=-57 wps
+1757712645.435548: wlan0:    skip - SSID mismatch
+1757712645.435586: wlan0: 6: e4:4e:12:58:9a:8f ssid='Saitina9' wpa_ie_len=0 rsn_ie_len=20 caps=0x1c31 level=-61 wps
+1757712645.435613: wlan0:    skip - SSID mismatch
+1757712645.435650: wlan0: 7: 20:98:d8:21:1d:f3 ssid='Hata2' wpa_ie_len=26 rsn_ie_len=26 caps=0x411 level=-65 wps
+1757712645.435728: wlan0:    selected based on RSN IE
+1757712645.435774: wlan0:    selected BSS 20:98:d8:21:1d:f3 ssid='Hata2'
+1757712645.435839: wlan0: Considering connect request: reassociate: 0  selected: 20:98:d8:21:1d:f3  bssid: 00:00:00:00:00:00  pending: 00:00:00:00:00:00  wpa_state: SCANNING  ssid=0xe7070  current_ssid=(nil)
+1757712645.435880: wlan0: Request association with 20:98:d8:21:1d:f3
+1757712645.435923: WPA: Unrecognized EAPOL-Key Key Data IE - hexdump(len=7): 00 05 48 61 74 61 32
+1757712645.435964: WPA: Unrecognized EAPOL-Key Key Data IE - hexdump(len=3): 03 01 09
+1757712645.435988: WPA: Unrecognized EAPOL-Key Key Data IE - hexdump(len=3): 2a 01 00
+1757712645.436013: WPA: Unrecognized EAPOL-Key Key Data IE - hexdump(len=7): 0b 05 02 00 12 00 00
+1757712645.436045: WPA: Unrecognized EAPOL-Key Key Data IE - hexdump(len=24): 3d 16 09 07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1757712645.436109: WPA: WPA IE in EAPOL-Key - hexdump(len=28): dd 1a 00 50 f2 01 01 00 00 50 f2 02 02 00 00 50 f2 02 00 50 f2 04 01 00 00 50 f2 02
+1757712645.436179: WPA: RSN IE in EAPOL-Key - hexdump(len=28): 30 1a 01 00 00 0f ac 02 02 00 00 0f ac 02 00 0f ac 04 01 00 00 0f ac 02 00 00 00 00
+1757712645.436252: TDLS: TDLS is allowed in the target BSS
+1757712645.436303: wlan0: Trying to associate with 20:98:d8:21:1d:f3 (SSID='Hata2' freq=2452 MHz)
+1757712645.436324: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.436440: wlan0: Cancelling scan request
+1757712645.436490: wlan0: P2P: Station mode scan operation not pending anymore (sta_scan_pending=0 p2p_cb_on_scan_complete=0)
+1757712645.436550: wlan0: WPA: clearing own WPA/RSN IE
+1757712645.436588: wlan0: Automatic auth_alg selection: 0x1
+1757712645.436624: RSN: PMKSA cache search - network_ctx=0xe7070 try_opportunistic=0
+1757712645.436673: RSN: Search for BSSID 20:98:d8:21:1d:f3
+1757712645.436697: RSN: No PMKSA cache entry found
+1757712645.436722: wlan0: RSN: using IEEE 802.11i/D9.0
+1757712645.436753: wlan0: WPA: Selected cipher suites: group 8 pairwise 24 key_mgmt 2 proto 2
+1757712645.436786: WPA: set AP WPA IE - hexdump(len=28): dd 1a 00 50 f2 01 01 00 00 50 f2 02 02 00 00 50 f2 02 00 50 f2 04 01 00 00 50 f2 02
+1757712645.436867: WPA: set AP RSN IE - hexdump(len=28): 30 1a 01 00 00 0f ac 02 02 00 00 0f ac 02 00 0f ac 04 01 00 00 0f ac 02 00 00 00 00
+1757712645.436960: wlan0: WPA: using GTK TKIP
+1757712645.436994: wlan0: WPA: using PTK CCMP
+1757712645.437020: wlan0: WPA: using KEY_MGMT WPA-PSK
+1757712645.437043: WPA: Set own WPA IE default - hexdump(len=22): 30 14 01 00 00 0f ac 02 01 00 00 0f ac 04 01 00 00 0f ac 02 00 00
+1757712645.437136: wlan0: No keys have been configured - skip key clearing
+1757712645.437171: wlan0: State: SCANNING -> ASSOCIATING
+1757712645.437194: wpa_driver_nl80211_set_operstate: operstate 0->0 (DORMANT)
+1757712645.437216: netlink: Operstate: linkmode=-1, operstate=5
+1757712645.437304: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.437406: Limit connection to BSSID 20:98:d8:21:1d:f3 freq=2452 MHz based on scan results (bssid_set=0)
+1757712645.437440: nl80211: Get shared freq for PHY phy0
+1757712645.437459: nl80211: No shared interface for PHY (phy0) in associated state
+1757712645.437490: nl80211: Set mode ifindex 2 iftype 2 (STATION)
+1757712645.437637: nl80211: Unsubscribe mgmt frames handle 0xe76b0 (mode change)
+1757712645.437880: nl80211: Subscribe to mgmt frames with non-AP handle 0xe76b0
+1757712645.437920: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712645.437941: nl80211: Register frame match - hexdump(len=2): 04 0a
+1757712645.438039: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712645.438065: nl80211: Register frame match - hexdump(len=2): 04 0b
+1757712645.438146: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712645.438169: nl80211: Register frame match - hexdump(len=2): 04 0c
+1757712645.438248: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712645.438290: nl80211: Register frame match - hexdump(len=2): 04 0d
+1757712645.438371: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712645.438395: nl80211: Register frame match - hexdump(len=6): 04 09 50 6f 9a 09
+1757712645.438482: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712645.438506: nl80211: Register frame match - hexdump(len=5): 7f 50 6f 9a 09
+1757712645.438588: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712645.438611: nl80211: Register frame match - hexdump(len=1): 06
+1757712645.438686: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712645.438710: nl80211: Register frame match - hexdump(len=2): 0a 07
+1757712645.438787: nl80211: Register frame type=0xd0 nl_handle=0xe76b0
+1757712645.438810: nl80211: Register frame match - hexdump(len=2): 0a 11
+1757712645.438890: nl80211: Connect (ifindex=2)
+1757712645.438914:   * bssid=20:98:d8:21:1d:f3
+1757712645.438938:   * freq=2452
+1757712645.438955:   * SSID - hexdump_ascii(len=5):
+     48 61 74 61 32                                    Hata2           
+1757712645.439007:   * IEs - hexdump(len=22): 30 14 01 00 00 0f ac 02 01 00 00 0f ac 04 01 00 00 0f ac 02 00 00
+1757712645.439068:   * Auth Type 0
+1757712645.439086:   * WPA Versions 0x2
+1757712645.440143: nl80211: Connect request send successfully
+1757712645.440235: wlan0: Setting authentication timeout: 10 sec 0 usec
+1757712645.440326: EAPOL: External notification - EAP success=0
+1757712645.440400: EAPOL: Supplicant port status: Unauthorized
+1757712645.440448: nl80211: Set supplicant port unauthorized for 00:00:00:00:00:00
+1757712645.440873: EAPOL: External notification - EAP fail=0
+1757712645.440949: EAPOL: Supplicant port status: Unauthorized
+1757712645.440999: nl80211: Set supplicant port unauthorized for 00:00:00:00:00:00
+1757712645.441335: EAPOL: External notification - portControl=Auto
+1757712645.441407: EAPOL: Supplicant port status: Unauthorized
+1757712645.441455: nl80211: Set supplicant port unauthorized for 00:00:00:00:00:00
+1757712645.441810: RSN: Ignored PMKID candidate without preauth flag
+1757712645.518965: nl80211: Drv Event 46 (NL80211_CMD_CONNECT) received for wlan0
+1757712645.519022: nl80211: Connect event
+1757712645.519526: nl80211: Associated on 2452 MHz
+1757712645.519567: nl80211: Associated with 20:98:d8:21:1d:f3
+1757712645.519780: nl80211: Operating frequency for the associated BSS from scan results: 2452 MHz
+1757712645.519823: wlan0: Event ASSOC (0) received
+1757712645.519856: wlan0: Association info event
+1757712645.519878: req_ies - hexdump(len=84): 03 00 00 05 48 61 74 61 32 01 08 82 84 8b 96 0c 12 18 24 32 04 30 48 60 6c 30 14 01 00 00 0f ac 02 01 00 00 0f ac 04 01 00 00 0f ac 02 00 00 dd 07 00 50 f2 02 00 01 00 2d 1a 6e 19 1d ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1757712645.520061: resp_ies - hexdump(len=138): 01 08 82 84 8b 96 0c 12 18 24 32 04 30 48 60 6c dd 18 00 50 f2 02 01 01 00 00 03 a4 00 00 27 a4 00 00 42 43 5e 00 62 32 2f 00 dd 18 00 50 f2 04 10 4a 00 01 10 10 3b 00 01 03 10 49 00 06 00 37 2a 00 01 20 2d 1a ee 11 17 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 3d 16 09 07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 dd 06 00 e0 4c 02 01 60 7f 08 00 00 00 00 00 00 00 00
+1757712645.520354: WPA: Unrecognized EAPOL-Key Key Data IE - hexdump(len=24): 3d 16 09 07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1757712645.520432: wlan0: freq=2452 MHz
+1757712645.520459: WPA: set own WPA/RSN IE - hexdump(len=22): 30 14 01 00 00 0f ac 02 01 00 00 0f ac 04 01 00 00 0f ac 02 00 00
+1757712645.520537: wlan0: State: ASSOCIATING -> ASSOCIATED
+1757712645.520562: wpa_driver_nl80211_set_operstate: operstate 0->0 (DORMANT)
+1757712645.520584: netlink: Operstate: linkmode=-1, operstate=5
+1757712645.520657: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.520801: wlan0: Associated to a new BSS: BSSID=20:98:d8:21:1d:f3
+1757712645.520843: wlan0: No keys have been configured - skip key clearing
+1757712645.520907: WPA: set AP WPA IE - hexdump(len=28): dd 1a 00 50 f2 01 01 00 00 50 f2 02 02 00 00 50 f2 02 00 50 f2 04 01 00 00 50 f2 02
+1757712645.520986: WPA: set AP RSN IE - hexdump(len=28): 30 1a 01 00 00 0f ac 02 02 00 00 0f ac 02 00 0f ac 04 01 00 00 0f ac 02 00 00 00 00
+1757712645.521072: wlan0: Associated with 20:98:d8:21:1d:f3
+1757712645.521093: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.521197: wlan0: WPA: Association event - clear replay counter
+1757712645.521228: wlan0: WPA: Clear old PTK
+1757712645.521252: TDLS: Remove peers on association
+1757712645.521299: EAPOL: External notification - portEnabled=0
+1757712645.521331: EAPOL: Supplicant port status: Unauthorized
+1757712645.521349: nl80211: Set supplicant port unauthorized for 20:98:d8:21:1d:f3
+1757712645.521615: EAPOL: External notification - portValid=0
+1757712645.521647: EAPOL: Supplicant port status: Unauthorized
+1757712645.521666: nl80211: Set supplicant port unauthorized for 20:98:d8:21:1d:f3
+1757712645.521829: EAPOL: External notification - EAP success=0
+1757712645.521855: EAPOL: Supplicant port status: Unauthorized
+1757712645.521873: nl80211: Set supplicant port unauthorized for 20:98:d8:21:1d:f3
+1757712645.522030: EAPOL: External notification - portEnabled=1
+1757712645.522056: EAPOL: SUPP_PAE entering state CONNECTING
+1757712645.522073: EAPOL: enable timer tick
+1757712645.522095: EAPOL: SUPP_BE entering state IDLE
+1757712645.522123: wlan0: Setting authentication timeout: 10 sec 0 usec
+1757712645.522156: wlan0: Cancelling scan request
+1757712645.522185: wlan0: P2P: Station mode scan operation not pending anymore (sta_scan_pending=0 p2p_cb_on_scan_complete=0)
+1757712645.522268: RTM_NEWLINK: operstate=0 ifi_flags=0x11003 ([UP][LOWER_UP])
+1757712645.522300: RTM_NEWLINK, IFLA_IFNAME: Interface 'wlan0' added
+1757712645.522366: nl80211: if_removed already cleared - ignore event
+1757712645.522399: RTM_NEWLINK: operstate=0 ifi_flags=0x11003 ([UP][LOWER_UP])
+1757712645.522423: RTM_NEWLINK, IFLA_IFNAME: Interface 'wlan0' added
+1757712645.522482: nl80211: if_removed already cleared - ignore event
+1757712645.522512: RTM_NEWLINK: operstate=0 ifi_flags=0x11003 ([UP][LOWER_UP])
+1757712645.522537: RTM_NEWLINK, IFLA_IFNAME: Interface 'wlan0' added
+1757712645.522594: nl80211: if_removed already cleared - ignore event
+1757712645.522623: RTM_NEWLINK: operstate=0 ifi_flags=0x11003 ([UP][LOWER_UP])
+1757712645.522646: RTM_NEWLINK, IFLA_IFNAME: Interface 'wlan0' added
+1757712645.522705: nl80211: if_removed already cleared - ignore event
+1757712645.522756: wlan0: RX EAPOL from 20:98:d8:21:1d:f3
+1757712645.522792: wlan0: Setting authentication timeout: 10 sec 0 usec
+1757712645.522829: wlan0: IEEE 802.1X RX: version=1 type=3 length=117
+1757712645.522859: wlan0:   EAPOL-Key type=2
+1757712645.522893: wlan0:   key_info 0x8a (ver=2 keyidx=0 rsvd=0 Pairwise Ack)
+1757712645.522921: wlan0:   key_length=16 key_data_length=22
+1757712645.522942:   replay_counter - hexdump(len=8): 00 00 00 00 00 00 00 00
+1757712645.522976:   key_nonce - hexdump(len=32): 8f 6b 24 b9 44 80 64 93 67 b4 24 c9 2c ef e7 b3 ee 48 1a fb ee 4a 65 54 dc 16 6e 61 a1 8f 51 3f
+1757712645.523051:   key_iv - hexdump(len=16): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1757712645.523099:   key_rsc - hexdump(len=8): 00 00 00 00 00 00 00 00
+1757712645.523134:   key_id (reserved) - hexdump(len=8): 00 00 00 00 00 00 00 00
+1757712645.523167:   key_mic - hexdump(len=16): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1757712645.523232: wlan0: State: ASSOCIATED -> 4WAY_HANDSHAKE
+1757712645.523272: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.523395: wlan0: WPA: RX message 1 of 4-Way Handshake from 20:98:d8:21:1d:f3 (ver=2)
+1757712645.523425: RSN: msg 1/4 key data - hexdump(len=22): dd 14 00 0f ac 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1757712645.523489: WPA: PMKID in EAPOL-Key - hexdump(len=22): dd 14 00 0f ac 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1757712645.523572: RSN: PMKID from Authenticator - hexdump(len=16): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1757712645.523631: wlan0: RSN: no matching PMKID found
+1757712645.528867: WPA: Renewed SNonce - hexdump(len=32): 43 7b 6b 01 cf 2e 1e 30 41 62 b4 96 ab 62 0f 4e d3 e5 90 29 63 2d 9f 83 6e 11 41 ea 92 93 fd 71
+1757712645.529044: WPA: PTK derivation - A1=64:90:c1:1c:98:03 A2=20:98:d8:21:1d:f3
+1757712645.529076: WPA: Nonce1 - hexdump(len=32): 43 7b 6b 01 cf 2e 1e 30 41 62 b4 96 ab 62 0f 4e d3 e5 90 29 63 2d 9f 83 6e 11 41 ea 92 93 fd 71
+1757712645.529152: WPA: Nonce2 - hexdump(len=32): 8f 6b 24 b9 44 80 64 93 67 b4 24 c9 2c ef e7 b3 ee 48 1a fb ee 4a 65 54 dc 16 6e 61 a1 8f 51 3f
+1757712645.529226: WPA: PMK - hexdump(len=32): [REMOVED]
+1757712645.529246: WPA: PTK - hexdump(len=48): [REMOVED]
+1757712645.529265: WPA: WPA IE for msg 2/4 - hexdump(len=22): 30 14 01 00 00 0f ac 02 01 00 00 0f ac 04 01 00 00 0f ac 02 00 00
+1757712645.529331: WPA: Replay Counter - hexdump(len=8): 00 00 00 00 00 00 00 00
+1757712645.529374: wlan0: WPA: Sending EAPOL-Key 2/4
+1757712645.529434: WPA: KCK - hexdump(len=16): [REMOVED]
+1757712645.529454: WPA: Derived Key MIC - hexdump(len=16): c1 e1 19 5d 20 50 bd 2c 10 69 33 14 dd c1 8d ad
+1757712645.534877: wlan0: RX EAPOL from 20:98:d8:21:1d:f3
+1757712645.534936: wlan0: IEEE 802.1X RX: version=1 type=3 length=175
+1757712645.534967: wlan0:   EAPOL-Key type=2
+1757712645.535002: wlan0:   key_info 0x13ca (ver=2 keyidx=0 rsvd=0 Pairwise Install Ack MIC Secure Encr)
+1757712645.535031: wlan0:   key_length=16 key_data_length=80
+1757712645.535052:   replay_counter - hexdump(len=8): 00 00 00 00 00 00 00 01
+1757712645.535088:   key_nonce - hexdump(len=32): 8f 6b 24 b9 44 80 64 93 67 b4 24 c9 2c ef e7 b3 ee 48 1a fb ee 4a 65 54 dc 16 6e 61 a1 8f 51 3f
+1757712645.535162:   key_iv - hexdump(len=16): ee 48 1a fb ee 4a 65 54 dc 16 6e 61 a2 8f 51 3f
+1757712645.535208:   key_rsc - hexdump(len=8): 5f 12 00 00 00 00 00 00
+1757712645.535241:   key_id (reserved) - hexdump(len=8): 00 00 00 00 00 00 00 00
+1757712645.535275:   key_mic - hexdump(len=16): 80 f1 68 cd 9e c5 77 21 52 21 0b e0 b3 5c 25 27
+1757712645.535367: RSN: encrypted key data - hexdump(len=80): 01 e0 76 1b 8c 2b 30 71 47 8f 0f 6b 1b 1b e6 fa 17 5c 6a 84 4e e2 ef 1e 04 86 33 54 dd 87 58 39 86 94 28 7a 7f 0c 95 cc ad 49 99 12 1b 88 84 14 af 83 2e c4 01 17 6e 38 2d e0 45 07 2f 8f 54 97 a1 8d b5 67 36 0d 33 08 47 ef dd ca d1 4e d2 03
+1757712645.535638: WPA: decrypted EAPOL-Key key data - hexdump(len=72): [REMOVED]
+1757712645.535677: wlan0: State: 4WAY_HANDSHAKE -> 4WAY_HANDSHAKE
+1757712645.535712: wlan0: WPA: RX message 3 of 4-Way Handshake from 20:98:d8:21:1d:f3 (ver=2)
+1757712645.535734: WPA: IE KeyData - hexdump(len=72): 30 1a 01 00 00 0f ac 02 02 00 00 0f ac 02 00 0f ac 04 01 00 00 0f ac 02 00 00 00 00 dd 26 00 0f ac 01 01 00 1d 84 b6 4c 0d ed 3a 15 86 aa 84 d6 64 bd ae eb b2 b3 aa f8 0f f6 21 08 3e 19 f3 8d 32 29 4d cb dd 00 00 00
+1757712645.535892: WPA: RSN IE in EAPOL-Key - hexdump(len=28): 30 1a 01 00 00 0f ac 02 02 00 00 0f ac 02 00 0f ac 04 01 00 00 0f ac 02 00 00 00 00
+1757712645.535967: WPA: GTK in EAPOL-Key - hexdump(len=40): [REMOVED]
+1757712645.535999: wlan0: WPA: Sending EAPOL-Key 4/4
+1757712645.536051: WPA: KCK - hexdump(len=16): [REMOVED]
+1757712645.536071: WPA: Derived Key MIC - hexdump(len=16): 1e 61 40 ea 18 05 1e 09 a1 40 83 ec 18 15 88 0c
+1757712645.536215: wlan0: WPA: Installing PTK to the driver
+1757712645.536341: wpa_driver_nl80211_set_key: ifindex=2 (wlan0) alg=3 addr=0xe7974 key_idx=0 set_tx=1 seq_len=6 key_len=16
+1757712645.536402:    addr=20:98:d8:21:1d:f3
+1757712645.536831: EAPOL: External notification - portValid=1
+1757712645.536878: wlan0: State: 4WAY_HANDSHAKE -> GROUP_HANDSHAKE
+1757712645.536921: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.537037: RSN: received GTK in pairwise handshake - hexdump(len=34): [REMOVED]
+1757712645.537068: WPA: Group Key - hexdump(len=32): [REMOVED]
+1757712645.537097: wlan0: WPA: Installing GTK to the driver (keyidx=1 tx=0 len=32)
+1757712645.537151: WPA: RSC - hexdump(len=6): 5f 12 00 00 00 00
+1757712645.537243: wpa_driver_nl80211_set_key: ifindex=2 (wlan0) alg=2 addr=0x9e64c key_idx=1 set_tx=0 seq_len=6 key_len=32
+1757712645.537286:    broadcast key
+1757712645.537570: wlan0: WPA: Key negotiation completed with 20:98:d8:21:1d:f3 [PTK=CCMP GTK=TKIP]
+1757712645.537598: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.537703: wlan0: Cancelling authentication timeout
+1757712645.537740: wlan0: State: GROUP_HANDSHAKE -> COMPLETED
+1757712645.537777: wlan0: CTRL-EVENT-CONNECTED - Connection to 20:98:d8:21:1d:f3 completed (auth) [id=0 id_str=]
+1757712645.537800: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.537891: wpa_driver_nl80211_set_operstate: operstate 0->1 (UP)
+1757712645.537918: netlink: Operstate: linkmode=-1, operstate=6
+1757712645.538296: wlan0: P2P: Station mode scan operation not pending anymore (sta_scan_pending=0 p2p_cb_on_scan_complete=0)
+1757712645.538361: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712645.538480: EAPOL: External notification - portValid=1
+1757712645.538513: EAPOL: External notification - EAP success=1
+1757712645.538533: EAPOL: SUPP_PAE entering state AUTHENTICATING
+1757712645.538550: EAPOL: SUPP_BE entering state SUCCESS
+1757712645.538566: EAP: EAP entering state DISABLED
+1757712645.538583: EAPOL: SUPP_PAE entering state AUTHENTICATED
+1757712645.538601: EAPOL: Supplicant port status: Authorized
+1757712645.538618: nl80211: Set supplicant port authorized for 20:98:d8:21:1d:f3
+1757712645.538862: EAPOL: SUPP_BE entering state IDLE
+1757712645.538899: EAPOL authentication completed successfully
+1757712645.539073: wpa_driver_nl80211_driver_cmd 69 buf = GTK_REKEY_OFFLOAD, len = 17
+1757712645.539236: wpa_driver_nl80211_driver_cmd OK len = 0, 2
+1757712645.539352: RTM_NEWLINK: operstate=1 ifi_flags=0x11043 ([UP][RUNNING][LOWER_UP])
+1757712645.539393: RTM_NEWLINK, IFLA_IFNAME: Interface 'wlan0' added
+1757712645.539487: nl80211: if_removed already cleared - ignore event
+1757712646.523198: EAPOL: startWhen --> 0
+1757712646.523287: EAPOL: disable timer tick
+1757712654.961965: [CTRL_IFACE]wlan0: STATUS
+1757712654.962046: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757712654.962120: wlan0: Control interface command 'STATUS'
+1757712654.962451: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712654.962605: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712655.014142: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757712655.014228: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757712655.014308: wlan0: Control interface command 'SIGNAL_POLL'
+1757712834.142968: wlan0: BSS: Remove id 0 BSSID 20:98:d8:2e:78:c9 SSID 'Arlen' due to wpa_bss_flush_by_age
+1757712834.143055: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.143212: wlan0: BSS: Remove id 1 BSSID 20:98:d8:2e:78:c8 SSID '' due to wpa_bss_flush_by_age
+1757712834.143253: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.143369: wlan0: BSS: Remove id 2 BSSID 8c:90:2d:ba:42:6a SSID 'Fenaida' due to wpa_bss_flush_by_age
+1757712834.143407: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.143513: wlan0: BSS: Remove id 3 BSSID 8e:90:2d:aa:42:6a SSID '' due to wpa_bss_flush_by_age
+1757712834.143549: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.143654: wlan0: BSS: Remove id 4 BSSID dc:51:93:a5:f0:4c SSID 'Home_2.4G' due to wpa_bss_flush_by_age
+1757712834.143689: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.143831: wlan0: BSS: Remove id 5 BSSID d0:54:2d:10:b1:50 SSID 'Saurjan' due to wpa_bss_flush_by_age
+1757712834.143869: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.143975: wlan0: BSS: Remove id 6 BSSID e4:4e:12:58:9a:8f SSID 'Saitina9' due to wpa_bss_flush_by_age
+1757712834.144010: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.144114: wlan0: BSS: Remove id 8 BSSID e4:4e:12:59:1e:2f SSID 'Kosaibaeva' due to wpa_bss_flush_by_age
+1757712834.144150: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.144254: wlan0: BSS: Remove id 9 BSSID 4c:f2:bf:29:cc:1c SSID 'Home16' due to wpa_bss_flush_by_age
+1757712834.144290: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.144394: wlan0: BSS: Remove id 10 BSSID 20:98:d8:36:52:ee SSID 'Ekaterina ' due to wpa_bss_flush_by_age
+1757712834.144430: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.144535: wlan0: BSS: Remove id 11 BSSID 20:98:d8:02:20:b1 SSID '26101996keti' due to wpa_bss_flush_by_age
+1757712834.144571: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.144680: wlan0: BSS: Remove id 12 BSSID e4:90:10:0f:9e:48 SSID 'Ardager' due to wpa_bss_flush_by_age
+1757712834.144718: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.144828: wlan0: BSS: Remove id 13 BSSID 4c:f2:bf:31:56:2c SSID 'Luza222' due to wpa_bss_flush_by_age
+1757712834.144865: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.144975: wlan0: BSS: Remove id 14 BSSID ae:15:a2:a3:5d:bc SSID '' due to wpa_bss_flush_by_age
+1757712834.145012: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.145135: wlan0: BSS: Remove id 15 BSSID 7e:02:51:9d:fb:e2 SSID '\xd0\xa2\xd0\xb0\xd0\xbc\xd0\xb0\xd1\x80\xd0\xb0' due to wpa_bss_flush_by_age
+1757712834.145172: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.145277: wlan0: BSS: Remove id 16 BSSID 58:ea:1f:9a:be:ca SSID 'Home37 5G' due to wpa_bss_flush_by_age
+1757712834.145313: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.145418: wlan0: BSS: Remove id 17 BSSID 5c:e9:31:dd:78:93 SSID 'TP-Link_7893' due to wpa_bss_flush_by_age
+1757712834.145454: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.145558: wlan0: BSS: Remove id 18 BSSID 94:f9:17:f7:4c:58 SSID 'WIFI-4C58' due to wpa_bss_flush_by_age
+1757712834.145593: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757712834.145698: wlan0: BSS: Remove id 19 BSSID 58:95:d8:a1:b8:b6 SSID 'KZT 44' due to wpa_bss_flush_by_age
+1757712834.145734: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757714455.057694: [CTRL_IFACE]wlan0: STATUS
+1757714455.057780: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757714455.057858: wlan0: Control interface command 'STATUS'
+1757714455.058138: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757714455.058310: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757714455.109362: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757714455.109446: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757714455.109526: wlan0: Control interface command 'SIGNAL_POLL'
+1757716255.056551: [CTRL_IFACE]wlan0: STATUS
+1757716255.056719: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757716255.056808: wlan0: Control interface command 'STATUS'
+1757716255.057037: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757716255.057192: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757716255.108924: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757716255.109013: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757716255.109098: wlan0: Control interface command 'SIGNAL_POLL'
+1757718055.054581: [CTRL_IFACE]wlan0: STATUS
+1757718055.054662: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757718055.054734: wlan0: Control interface command 'STATUS'
+1757718055.054940: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757718055.055102: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757718055.107288: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757718055.107372: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757718055.107455: wlan0: Control interface command 'SIGNAL_POLL'
+1757719855.057663: [CTRL_IFACE]wlan0: STATUS
+1757719855.057745: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757719855.057818: wlan0: Control interface command 'STATUS'
+1757719855.058043: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757719855.058219: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757719855.111232: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757719855.111316: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757719855.111397: wlan0: Control interface command 'SIGNAL_POLL'
+1757721655.054839: [CTRL_IFACE]wlan0: STATUS
+1757721655.054923: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757721655.054996: wlan0: Control interface command 'STATUS'
+1757721655.055256: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757721655.055408: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757721655.106781: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757721655.106866: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757721655.106948: wlan0: Control interface command 'SIGNAL_POLL'
+1757723455.054934: [CTRL_IFACE]wlan0: STATUS
+1757723455.055050: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757723455.055124: wlan0: Control interface command 'STATUS'
+1757723455.055321: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757723455.055462: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757723455.106351: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757723455.106436: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757723455.106518: wlan0: Control interface command 'SIGNAL_POLL'
+1757725255.054394: [CTRL_IFACE]wlan0: STATUS
+1757725255.054476: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757725255.054548: wlan0: Control interface command 'STATUS'
+1757725255.054749: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757725255.054896: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757725255.105568: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757725255.105650: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757725255.105752: wlan0: Control interface command 'SIGNAL_POLL'
+1757727055.055027: [CTRL_IFACE]wlan0: STATUS
+1757727055.055107: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757727055.055179: wlan0: Control interface command 'STATUS'
+1757727055.055380: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757727055.055528: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757727055.106625: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757727055.106841: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757727055.106924: wlan0: Control interface command 'SIGNAL_POLL'
+1757728855.054360: [CTRL_IFACE]wlan0: STATUS
+1757728855.054441: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757728855.054514: wlan0: Control interface command 'STATUS'
+1757728855.054722: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757728855.054868: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757728855.105748: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757728855.105830: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757728855.105912: wlan0: Control interface command 'SIGNAL_POLL'
+1757730655.054736: [CTRL_IFACE]wlan0: STATUS
+1757730655.054817: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757730655.054891: wlan0: Control interface command 'STATUS'
+1757730655.055090: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757730655.055235: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757730655.106076: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757730655.106160: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757730655.106243: wlan0: Control interface command 'SIGNAL_POLL'
+1757732455.054806: [CTRL_IFACE]wlan0: STATUS
+1757732455.054890: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757732455.054964: wlan0: Control interface command 'STATUS'
+1757732455.055169: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757732455.055316: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757732455.105348: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757732455.105430: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757732455.105511: wlan0: Control interface command 'SIGNAL_POLL'
+1757734255.056032: [CTRL_IFACE]wlan0: STATUS
+1757734255.056116: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757734255.056188: wlan0: Control interface command 'STATUS'
+1757734255.056451: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757734255.056606: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757734255.107723: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757734255.107807: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757734255.107887: wlan0: Control interface command 'SIGNAL_POLL'
+1757736055.054677: [CTRL_IFACE]wlan0: STATUS
+1757736055.054759: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757736055.054834: wlan0: Control interface command 'STATUS'
+1757736055.055066: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757736055.055212: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757736055.105740: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757736055.105825: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757736055.105907: wlan0: Control interface command 'SIGNAL_POLL'
+1757737855.054674: [CTRL_IFACE]wlan0: STATUS
+1757737855.054756: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757737855.054827: wlan0: Control interface command 'STATUS'
+1757737855.055067: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757737855.055213: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757737855.106761: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757737855.106845: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757737855.106927: wlan0: Control interface command 'SIGNAL_POLL'
+1757739655.054415: [CTRL_IFACE]wlan0: STATUS
+1757739655.054493: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757739655.054567: wlan0: Control interface command 'STATUS'
+1757739655.054768: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757739655.054919: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757739655.105993: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757739655.106075: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757739655.106154: wlan0: Control interface command 'SIGNAL_POLL'
+1757741455.054980: [CTRL_IFACE]wlan0: STATUS
+1757741455.055064: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757741455.055137: wlan0: Control interface command 'STATUS'
+1757741455.055337: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757741455.055486: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757741455.107829: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757741455.107911: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757741455.107992: wlan0: Control interface command 'SIGNAL_POLL'
+1757743180.393101: [CTRL_IFACE]wlan0: STATUS
+1757743180.393184: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757743180.393257: wlan0: Control interface command 'STATUS'
+1757743180.393464: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757743180.393610: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757743180.444119: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757743180.444204: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757743180.444283: wlan0: Control interface command 'SIGNAL_POLL'
+1757743295.388572: [CTRL_IFACE]wlan0: STATUS
+1757743295.388654: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757743295.388727: wlan0: Control interface command 'STATUS'
+1757743295.388932: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757743295.389080: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757743295.440649: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757743295.440733: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757743295.440814: wlan0: Control interface command 'SIGNAL_POLL'
+1757744723.390498: [CTRL_IFACE]wlan0: STATUS
+1757744723.390578: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757744723.390653: wlan0: Control interface command 'STATUS'
+1757744723.390872: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757744723.391017: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757744723.449287: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757744723.449387: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757744723.449488: wlan0: Control interface command 'SIGNAL_POLL'
+1757746523.478252: [CTRL_IFACE]wlan0: STATUS
+1757746523.478335: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757746523.478408: wlan0: Control interface command 'STATUS'
+1757746523.478648: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757746523.478800: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757746523.530777: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757746523.530861: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757746523.530940: wlan0: Control interface command 'SIGNAL_POLL'
+1757748323.478288: [CTRL_IFACE]wlan0: STATUS
+1757748323.478370: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757748323.478441: wlan0: Control interface command 'STATUS'
+1757748323.478645: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757748323.478794: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757748323.529241: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757748323.529323: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757748323.529404: wlan0: Control interface command 'SIGNAL_POLL'
+1757750123.478456: [CTRL_IFACE]wlan0: STATUS
+1757750123.478538: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757750123.478610: wlan0: Control interface command 'STATUS'
+1757750123.478823: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757750123.478966: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757750123.530650: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757750123.530730: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757750123.530814: wlan0: Control interface command 'SIGNAL_POLL'
+1757751923.478447: [CTRL_IFACE]wlan0: STATUS
+1757751923.478527: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757751923.478601: wlan0: Control interface command 'STATUS'
+1757751923.478804: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757751923.478952: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757751923.529236: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757751923.529321: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757751923.529400: wlan0: Control interface command 'SIGNAL_POLL'
+1757753723.478768: [CTRL_IFACE]wlan0: STATUS
+1757753723.478846: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757753723.478921: wlan0: Control interface command 'STATUS'
+1757753723.479121: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757753723.479267: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757753723.530239: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757753723.530333: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757753723.530423: wlan0: Control interface command 'SIGNAL_POLL'
+1757755523.478303: [CTRL_IFACE]wlan0: STATUS
+1757755523.478385: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757755523.478458: wlan0: Control interface command 'STATUS'
+1757755523.478664: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757755523.478811: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757755523.528972: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757755523.529057: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757755523.529137: wlan0: Control interface command 'SIGNAL_POLL'
+1757757323.478198: [CTRL_IFACE]wlan0: STATUS
+1757757323.478280: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757757323.478353: wlan0: Control interface command 'STATUS'
+1757757323.478553: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757757323.478696: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757757323.531099: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757757323.531181: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757757323.531261: wlan0: Control interface command 'SIGNAL_POLL'
+1757759123.479588: [CTRL_IFACE]wlan0: STATUS
+1757759123.479671: RX ctrl_iface - hexdump_ascii(len=6):
+     53 54 41 54 55 53                                 STATUS          
+1757759123.479747: wlan0: Control interface command 'STATUS'
+1757759123.479950: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757759123.480098: CTRL_IFACE monitor send - hexdump(len=20): 2f 74 6d 70 2f 77 69 66 69 6d 61 6e 2e 73 6f 63 6b 2e 32 00
+1757759123.529950: [CTRL_IFACE]wlan0: SIGNAL_POLL
+1757759123.530033: RX ctrl_iface - hexdump_ascii(len=11):
+     53 49 47 4e 41 4c 5f 50 4f 4c 4c                  SIGNAL_POLL     
+1757759123.530113: wlan0: Control interface command 'SIGNAL_POLL'

@@ -1,0 +1,44 @@
+sh: /sbin/e2fsck: not found
+sh: /sbin/e2fsck: not found
+sh: /sbin/e2fsck: not found
+sh: /sbin/e2fsck: not found
+
+
+Read Conf Dir:/tmp, blk_device:tmpfs, Type:tmpfs, opt:size=30m
+	ignore Dir:/tmp, blk_device:tmpfs, because not '/dev/mmcblk0p*'
+
+
+Read Conf Dir:/run/shm, blk_device:tmpfs, Type:tmpfs, opt:size=100m
+	ignore Dir:/run/shm, blk_device:tmpfs, because not '/dev/mmcblk0p*'
+
+
+Read Conf Dir:/mnt/data/, blk_device:/dev/mmcblk0p1, Type:ext4, opt:defaults
+	Check /mnt/data/
+	Check /dev/mmcblk0p1
+	Info:/dev/mmcblk0p1 File type block device....OK
+Running /sbin/e2fsck on /dev/mmcblk0p1
+Result----Success!
+
+
+Read Conf Dir:/mnt/default/, blk_device:/dev/mmcblk0p6, Type:ext4, opt:ro
+	Check /mnt/default/
+	Check /dev/mmcblk0p6
+	Info:/dev/mmcblk0p6 File type block device....OK
+Running /sbin/e2fsck on /dev/mmcblk0p6
+Result----Success!
+
+
+Read Conf Dir:/mnt/updbuf/, blk_device:/dev/mmcblk0p10, Type:ext4, opt:defaults
+	Check /mnt/updbuf/
+	Check /dev/mmcblk0p10
+	Info:/dev/mmcblk0p10 File type block device....OK
+Running /sbin/e2fsck on /dev/mmcblk0p10
+Result----Success!
+
+
+Read Conf Dir:/mnt/reserve/, blk_device:/dev/mmcblk0p11, Type:ext4, opt:defaults
+	Check /mnt/reserve/
+	Check /dev/mmcblk0p11
+	Info:/dev/mmcblk0p11 File type block device....OK
+Running /sbin/e2fsck on /dev/mmcblk0p11
+Result----Success!

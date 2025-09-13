@@ -1,0 +1,694 @@
+Sep 13 05:11:41 sun8i authpriv.info dropbear[28631]: Child connection from 192.168.0.12:52197
+Sep 13 05:11:43 sun8i user.warn kernel: [27675.380130] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:14,rx_unicast:15)
+Sep 13 05:11:44 sun8i authpriv.notice dropbear[28631]: Password auth succeeded for 'root' from 192.168.0.12:52197
+Sep 13 05:11:45 sun8i user.warn kernel: [27677.380146] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:67,rx_unicast:66)
+Sep 13 05:13:39 sun8i user.warn kernel: [27791.380121] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:346,rx_unicast:177)
+Sep 13 05:13:43 sun8i user.warn kernel: [27795.380127] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:11,rx_unicast:13)
+Sep 13 05:13:55 sun8i user.warn kernel: [27807.380129] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:11,rx_unicast:13)
+Sep 13 05:19:19 sun8i user.warn kernel: [28131.380143] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:12,rx_unicast:13)
+Sep 13 05:20:25 sun8i user.warn kernel: [28197.380121] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:11,rx_unicast:13)
+Sep 13 05:20:31 sun8i user.warn kernel: [28203.380118] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:11,rx_unicast:13)
+Sep 13 05:20:43 sun8i user.warn kernel: [28215.380120] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:11,rx_unicast:13)
+Sep 13 05:21:25 sun8i user.warn kernel: [28257.380148] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:13,rx_unicast:14)
+Sep 13 05:24:10 sun8i user.warn kernel: [28422.286940] COMPASS_RIGHT
+Sep 13 05:24:10 sun8i user.warn kernel: [28422.287078] compass_init
+Sep 13 05:24:10 sun8i user.warn kernel: [28422.287108] e_compass_fetch_sysconfig_para: twi_id is 1.
+Sep 13 05:24:10 sun8i user.warn kernel: [28422.287161] axp22_dldo3: Failed to create debugfs directory
+Sep 13 05:24:10 sun8i user.warn kernel: [28422.287185] set regulator voltage.COMPASS_LEFT
+Sep 13 05:24:10 sun8i user.warn kernel: [28422.287356] compass_init
+Sep 13 05:24:10 sun8i user.warn kernel: [28422.287384] e_compass_fetch_sysconfig_para: twi_id is 1.
+Sep 13 05:24:10 sun8i user.warn kernel: [28422.287433] axp22_dldo3: Failed to create debugfs directory
+Sep 13 05:24:10 sun8i user.warn kernel: [28422.287454] set regulator voltage.
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.288363] compass [st480] 899 st_compass_detect enter: 1
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.300107] compass [st480] 919 st_compass_detect: addr = 0xc
+Sep 13 05:24:10 sun8i user.info kernel: [28422.300379] [i2c1] incomplete xfer (status: 0x20, dev addr: 0xc)
+Sep 13 05:24:10 sun8i user.err kernel: [28422.300400] i2c_rxdata: transfer failed.
+Sep 13 05:24:10 sun8i user.info kernel: [28422.320341] [i2c1] incomplete xfer (status: 0x20, dev addr: 0xc)
+Sep 13 05:24:10 sun8i user.err kernel: [28422.320365] i2c_rxdata: transfer failed.
+Sep 13 05:24:10 sun8i user.info kernel: [28422.340338] [i2c1] incomplete xfer (status: 0x20, dev addr: 0xc)
+Sep 13 05:24:10 sun8i user.err kernel: [28422.340361] i2c_rxdata: transfer failed.
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.360113] compass [st480] 939 st_compass_detect:st480m Device not found!
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.360429] compass [st480_2] 899 st_compass_detect enter: 1
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.380093] compass [st480_2] 919 st_compass_detect: addr = 0xd
+Sep 13 05:24:10 sun8i user.info kernel: [28422.380379] [i2c1] incomplete xfer (status: 0x20, dev addr: 0xd)
+Sep 13 05:24:10 sun8i user.err kernel: [28422.380400] i2c_rxdata: transfer failed.
+Sep 13 05:24:10 sun8i user.info kernel: [28422.400359] [i2c1] incomplete xfer (status: 0x20, dev addr: 0xd)
+Sep 13 05:24:10 sun8i user.err kernel: [28422.400383] i2c_rxdata: transfer failed.
+Sep 13 05:24:10 sun8i user.info kernel: [28422.420380] [i2c1] incomplete xfer (status: 0x20, dev addr: 0xd)
+Sep 13 05:24:10 sun8i user.err kernel: [28422.420406] i2c_rxdata: transfer failed.
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.440072] compass [st480_2] 939 st_compass_detect:st480m Device not found!
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.440299] compass [qmcX983] 1113 qmc_compass_detect enter: 1, 1
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.440906] compass [qmcX983] 1133 qmc_compass_detect: addr = 0x2c
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.444856] compass [qmcX983] 558 compass hw compensate: 0, -6, 0
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.445025] compass [qmcX983] 1197 Find a QMC device: 5
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.445924] compass [qmcX983] 1012 qmcX983_probe E
+Sep 13 05:24:10 sun8i user.info kernel: [28422.447078] input: compass as /devices/virtual/input/input3
+Sep 13 05:24:10 sun8i user.warn kernel: [28422.448997] [hwinfo]: 3, 0
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.449046] compass [qmcX983] 1079 qmcX983 probe done
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.449187] compass [qmcX983_2] 1113 qmc_compass_detect enter: 1, 1
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.449873] compass [qmcX983_2] 1133 qmc_compass_detect: addr = 0x2d
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.454006] compass [qmcX983_2] 558 compass hw compensate: 0, -5, 0
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.454200] compass [qmcX983_2] 1197 Find a QMC device: 5
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.455207] compass [qmcX983_2] 1012 qmcX983_probe E
+Sep 13 05:24:10 sun8i user.info kernel: [28422.456162] input: compass_2 as /devices/virtual/input/input4
+Sep 13 05:24:10 sun8i user.warn kernel: [28422.458166] [hwinfo]: 4, 0
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.458502] compass [qmcX983_2] 1079 qmcX983 probe done
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.558893] compass [qmcX983_2] 893 qmcX983_open
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.564556] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.571688] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.622399] compass [qmcX983_2] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.635116] compass [qmcX983] 893 qmcX983_open
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.635134] compass [qmcX983_2] 948 enter qmcX983_ioctl: 16
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.635222] compass [qmcX983_2] 948 enter qmcX983_ioctl: 20
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.635249] compass [qmcX983_2] 948 enter qmcX983_ioctl: 18
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.635274] compass [qmcX983_2] 948 enter qmcX983_ioctl: 25
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.640165] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.649350] compass [qmcX983] 491 compass id: 5
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.701479] compass [qmcX983] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.714243] compass [qmcX983] 948 enter qmcX983_ioctl: 16
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.714297] compass [qmcX983] 948 enter qmcX983_ioctl: 20
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.714323] compass [qmcX983] 948 enter qmcX983_ioctl: 18
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.714348] compass [qmcX983] 948 enter qmcX983_ioctl: 25
+Sep 13 05:24:10 sun8i user.info kernel: [28422.758151] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.758803] compass [qmcX983] 183 selftest Timeout, Status register is ( 1)
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.758834] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.791344] compass [qmcX983] 491 compass id: 5
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.791370] compass [qmcX983] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.791392] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:24:10 sun8i user.debug kernel: [28422.798388] compass [qmcX983] 491 compass id: 5
+Sep 13 05:24:11 sun8i user.debug kernel: [28423.625437] compass [qmcX983_2] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 05:24:11 sun8i user.warn kernel: [28423.692328] [lds]: lds_pwm_request pwm 0 success!
+Sep 13 05:24:11 sun8i user.warn kernel: [28423.692364] [lds]: lds_pwm_set_polarity pwm 0, active low
+Sep 13 05:24:11 sun8i user.warn kernel: [28423.692398] [lds]: cmd: 10, value: 30000.
+Sep 13 05:24:11 sun8i user.warn kernel: [28423.692439] [lds]: cmd: 13, value: 20000.
+Sep 13 05:24:11 sun8i user.warn kernel: [28423.692455] [lds]: LDS_IOCTL_APP_START init duty_ns 500/50000.
+Sep 13 05:24:11 sun8i user.warn kernel: [28423.692570] [lds]: lds_pwm_enable pwm 0
+Sep 13 05:24:11 sun8i user.debug kernel: [28423.784815] compass [qmcX983] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 05:24:12 sun8i user.warn kernel: [28424.690038] [lds]: lds timer out 1000, step 300, current duty 2886
+Sep 13 05:24:20 sun8i user.info kernel: [28432.072749] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:24:25 sun8i user.debug kernel: [28437.426562] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 05:24:25 sun8i user.debug kernel: [28437.426684] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 05:24:25 sun8i user.debug kernel: [28437.426788] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 05:24:25 sun8i user.debug kernel: [28437.426821] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 05:24:25 sun8i user.info kernel: [28437.426925] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:24:25 sun8i user.warn kernel: [28437.429040] [lds]: cmd: 14, value: 0.
+Sep 13 05:24:25 sun8i user.warn kernel: [28437.429062] [lds]: speed: 30010, duty: 3571
+Sep 13 05:24:25 sun8i user.warn kernel: [28437.429156] [lds]: lds_pwm_disable pwm 0
+Sep 13 05:24:25 sun8i user.debug kernel: [28437.500104] compass [qmcX983_2] 932 qmcX983_release
+Sep 13 05:24:25 sun8i user.debug kernel: [28437.590108] compass [qmcX983] 932 qmcX983_release
+Sep 13 05:25:21 sun8i user.warn kernel: [28493.380143] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:11,rx_unicast:13)
+Sep 13 05:26:07 sun8i user.warn kernel: [28539.380139] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:30,rx_unicast:27)
+Sep 13 05:30:31 sun8i user.warn kernel: [28803.380151] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:12,rx_unicast:12)
+Sep 13 05:30:35 sun8i user.warn kernel: [28807.380150] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:14,rx_unicast:12)
+Sep 13 05:30:43 sun8i user.warn kernel: [28815.380127] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:149,rx_unicast:77)
+Sep 13 05:30:46 sun8i daemon.info udhcpc[745]: Sending renew...
+Sep 13 05:30:46 sun8i daemon.info udhcpc[745]: Lease of 192.168.0.11 obtained, lease time 28800
+Sep 13 05:30:46 sun8i daemon.info udhcpc[747]: Sending renew...
+Sep 13 05:30:46 sun8i daemon.info udhcpc[747]: Lease of 192.168.0.11 obtained, lease time 28800
+Sep 13 05:31:11 sun8i user.warn kernel: [28843.380142] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:14,rx_unicast:12)
+Sep 13 05:31:33 sun8i user.warn kernel: [28865.380150] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:43,rx_unicast:26)
+Sep 13 05:34:26 sun8i user.warn kernel: [29038.007526] uart_mcu_ioctl:162:get MCU state:wakeup
+Sep 13 05:34:26 sun8i user.warn kernel: [29038.062835] uart_mcu_ioctl:174:set MCU idle output 1
+Sep 13 05:45:47 sun8i user.warn kernel: [29719.380127] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:17,rx_unicast:14)
+Sep 13 05:55:44 sun8i user.warn kernel: [30316.633346] uart_mcu_ioctl:184:set MCU wakeup output 0
+Sep 13 05:55:44 sun8i user.warn kernel: [30316.633380] uart_mcu_ioctl:187:need msleep to wait for mcu wake
+Sep 13 05:55:44 sun8i user.warn kernel: [30316.666202] axp22_mfd_irq_work: 2000020000:600080cf6c
+Sep 13 05:55:44 sun8i user.warn kernel: [30316.667700] axp22_mfd_irq_work: 20000:600080cf6c
+Sep 13 05:55:44 sun8i user.warn kernel: [30316.735785] axp22_mfd_irq_work: 4000020000:600080cf6c
+Sep 13 05:55:44 sun8i user.warn kernel: [30316.736183] axp22_mfd_irq_work: 20000:600080cf6c
+Sep 13 05:55:47 sun8i user.debug kernel: [30319.879820] compass [qmcX983_2] 893 qmcX983_open
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.885528] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.892648] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.943539] compass [qmcX983_2] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.956224] compass [qmcX983_2] 948 enter qmcX983_ioctl: 16
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.956271] compass [qmcX983_2] 948 enter qmcX983_ioctl: 20
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.956296] compass [qmcX983_2] 948 enter qmcX983_ioctl: 18
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.956321] compass [qmcX983_2] 948 enter qmcX983_ioctl: 25
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.960230] compass [qmcX983] 893 qmcX983_open
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.965261] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.972945] compass [qmcX983] 491 compass id: 5
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.976643] compass [qmcX983_2] 183 selftest Timeout, Status register is ( 5)
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.976671] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.984172] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.984201] compass [qmcX983_2] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.984226] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:55:48 sun8i user.debug kernel: [30319.992785] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:55:48 sun8i user.debug kernel: [30320.025930] compass [qmcX983] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 05:55:48 sun8i user.debug kernel: [30320.039764] compass [qmcX983] 948 enter qmcX983_ioctl: 16
+Sep 13 05:55:48 sun8i user.debug kernel: [30320.039811] compass [qmcX983] 948 enter qmcX983_ioctl: 20
+Sep 13 05:55:48 sun8i user.debug kernel: [30320.039836] compass [qmcX983] 948 enter qmcX983_ioctl: 18
+Sep 13 05:55:48 sun8i user.debug kernel: [30320.039861] compass [qmcX983] 948 enter qmcX983_ioctl: 25
+Sep 13 05:55:48 sun8i user.debug kernel: [30320.056567] compass [qmcX983] 183 selftest Timeout, Status register is ( 5)
+Sep 13 05:55:48 sun8i user.debug kernel: [30320.056593] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:55:48 sun8i user.debug kernel: [30320.065578] compass [qmcX983] 491 compass id: 5
+Sep 13 05:55:48 sun8i user.debug kernel: [30320.065602] compass [qmcX983] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 05:55:48 sun8i user.debug kernel: [30320.065625] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:55:48 sun8i user.debug kernel: [30320.074112] compass [qmcX983] 491 compass id: 5
+Sep 13 05:55:48 sun8i user.warn kernel: [30320.123427] [lds]: cmd: 10, value: 30000.
+Sep 13 05:55:48 sun8i user.warn kernel: [30320.123477] [lds]: cmd: 13, value: 20000.
+Sep 13 05:55:48 sun8i user.warn kernel: [30320.123494] [lds]: LDS_IOCTL_APP_START init duty_ns 500/50000.
+Sep 13 05:55:48 sun8i user.warn kernel: [30320.123599] [lds]: lds_pwm_enable pwm 0
+Sep 13 05:55:48 sun8i user.info kernel: [30320.327257] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:55:49 sun8i user.debug kernel: [30320.985973] compass [qmcX983_2] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 05:55:49 sun8i user.debug kernel: [30321.084464] compass [qmcX983] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.120047] [lds]: lds timer out 1000, step 300, current duty 100
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.130845] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.130872] [lds]: lds_report_event: 1, 10
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.153976] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.154000] [lds]: lds_report_event: 1, 0
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.177095] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.177118] [lds]: lds_report_event: 1, 10
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.200216] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.200239] [lds]: lds_report_event: 1, 0
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.223339] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.223363] [lds]: lds_report_event: 1, 10
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.246434] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.246456] [lds]: lds_report_event: 1, 0
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.269559] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:55:49 sun8i user.warn kernel: [30321.269582] [lds]: lds_report_event: 1, 10
+Sep 13 05:55:50 sun8i user.info kernel: [30322.204957] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:55:55 sun8i user.info kernel: [30327.309539] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:55:55 sun8i user.debug kernel: [30327.336481] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 05:55:55 sun8i user.debug kernel: [30327.336580] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 05:55:55 sun8i user.debug kernel: [30327.336599] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 05:55:55 sun8i user.debug kernel: [30327.336673] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 05:55:55 sun8i user.warn kernel: [30327.344832] [lds]: cmd: 14, value: 0.
+Sep 13 05:55:55 sun8i user.warn kernel: [30327.344858] [lds]: speed: 29983, duty: 3568
+Sep 13 05:55:55 sun8i user.warn kernel: [30327.344956] [lds]: lds_pwm_disable pwm 0
+Sep 13 05:55:55 sun8i user.debug kernel: [30327.430187] compass [qmcX983] 932 qmcX983_release
+Sep 13 05:55:55 sun8i user.debug kernel: [30327.480147] compass [qmcX983_2] 932 qmcX983_release
+Sep 13 05:56:40 sun8i user.debug kernel: [30371.924303] compass [qmcX983_2] 893 qmcX983_open
+Sep 13 05:56:40 sun8i user.debug kernel: [30371.929934] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:56:40 sun8i user.debug kernel: [30371.936984] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:56:40 sun8i user.debug kernel: [30371.987784] compass [qmcX983_2] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.000089] compass [qmcX983_2] 948 enter qmcX983_ioctl: 16
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.000108] compass [qmcX983] 893 qmcX983_open
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.000153] compass [qmcX983_2] 948 enter qmcX983_ioctl: 20
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.000180] compass [qmcX983_2] 948 enter qmcX983_ioctl: 18
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.000204] compass [qmcX983_2] 948 enter qmcX983_ioctl: 25
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.005133] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.012818] compass [qmcX983] 491 compass id: 5
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.026483] compass [qmcX983_2] 183 selftest Timeout, Status register is ( 5)
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.026508] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.033605] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.033628] compass [qmcX983_2] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.033652] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.041040] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.064927] compass [qmcX983] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.078143] compass [qmcX983] 948 enter qmcX983_ioctl: 16
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.078222] compass [qmcX983] 948 enter qmcX983_ioctl: 20
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.078249] compass [qmcX983] 948 enter qmcX983_ioctl: 18
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.078274] compass [qmcX983] 948 enter qmcX983_ioctl: 25
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.103334] compass [qmcX983] 183 selftest Timeout, Status register is ( 5)
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.103364] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.111557] compass [qmcX983] 491 compass id: 5
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.111582] compass [qmcX983] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.111606] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:56:40 sun8i user.debug kernel: [30372.120800] compass [qmcX983] 491 compass id: 5
+Sep 13 05:56:40 sun8i user.warn kernel: [30372.222606] [lds]: cmd: 10, value: 30000.
+Sep 13 05:56:40 sun8i user.warn kernel: [30372.222658] [lds]: cmd: 13, value: 20000.
+Sep 13 05:56:40 sun8i user.warn kernel: [30372.222675] [lds]: LDS_IOCTL_APP_START init duty_ns 500/50000.
+Sep 13 05:56:40 sun8i user.warn kernel: [30372.222974] [lds]: lds_pwm_enable pwm 0
+Sep 13 05:56:40 sun8i user.info kernel: [30372.417480] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:56:41 sun8i user.debug kernel: [30373.065431] compass [qmcX983_2] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 05:56:41 sun8i user.debug kernel: [30373.144597] compass [qmcX983] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.220038] [lds]: lds timer out 1000, step 300, current duty 100
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.227075] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.227098] [lds]: lds_report_event: 1, 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.250198] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.250221] [lds]: lds_report_event: 1, 10
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.273322] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.273345] [lds]: lds_report_event: 1, 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.296448] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.296471] [lds]: lds_report_event: 1, 10
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.319571] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.319594] [lds]: lds_report_event: 1, 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.342692] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.342715] [lds]: lds_report_event: 1, 10
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.365813] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.365836] [lds]: lds_report_event: 1, 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.388938] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.388962] [lds]: lds_report_event: 1, 10
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.412066] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.412089] [lds]: lds_report_event: 1, 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.435198] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:41 sun8i user.warn kernel: [30373.435221] [lds]: lds_report_event: 1, 10
+Sep 13 05:56:46 sun8i user.info kernel: [30377.883259] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:56:46 sun8i user.debug kernel: [30377.892231] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 05:56:46 sun8i user.debug kernel: [30377.892337] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 05:56:46 sun8i user.debug kernel: [30377.892356] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 05:56:46 sun8i user.debug kernel: [30377.892430] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 05:56:46 sun8i user.warn kernel: [30377.902917] [lds]: cmd: 14, value: 0.
+Sep 13 05:56:46 sun8i user.warn kernel: [30377.902946] [lds]: speed: 29997, duty: 3554
+Sep 13 05:56:46 sun8i user.warn kernel: [30377.903050] [lds]: lds_pwm_disable pwm 0
+Sep 13 05:56:46 sun8i user.debug kernel: [30377.990171] compass [qmcX983] 932 qmcX983_release
+Sep 13 05:56:46 sun8i user.debug kernel: [30378.020120] compass [qmcX983_2] 932 qmcX983_release
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.724582] compass [qmcX983_2] 893 qmcX983_open
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.730244] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.737306] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.788394] compass [qmcX983_2] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.799486] compass [qmcX983] 893 qmcX983_open
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.799507] compass [qmcX983_2] 948 enter qmcX983_ioctl: 16
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.799551] compass [qmcX983_2] 948 enter qmcX983_ioctl: 20
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.799578] compass [qmcX983_2] 948 enter qmcX983_ioctl: 18
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.799604] compass [qmcX983_2] 948 enter qmcX983_ioctl: 25
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.804544] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.812073] compass [qmcX983] 491 compass id: 5
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.816347] compass [qmcX983_2] 183 selftest Timeout, Status register is ( 5)
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.816371] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.824753] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.824775] compass [qmcX983_2] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.824799] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.832287] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.864945] compass [qmcX983] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.877666] compass [qmcX983] 948 enter qmcX983_ioctl: 16
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.877710] compass [qmcX983] 948 enter qmcX983_ioctl: 20
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.877735] compass [qmcX983] 948 enter qmcX983_ioctl: 18
+Sep 13 05:56:49 sun8i user.debug kernel: [30381.877759] compass [qmcX983] 948 enter qmcX983_ioctl: 25
+Sep 13 05:56:50 sun8i user.debug kernel: [30381.896871] compass [qmcX983] 183 selftest Timeout, Status register is ( 5)
+Sep 13 05:56:50 sun8i user.debug kernel: [30381.896898] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:56:50 sun8i user.debug kernel: [30381.905603] compass [qmcX983] 491 compass id: 5
+Sep 13 05:56:50 sun8i user.debug kernel: [30381.905629] compass [qmcX983] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 05:56:50 sun8i user.debug kernel: [30381.905653] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:56:50 sun8i user.debug kernel: [30381.915086] compass [qmcX983] 491 compass id: 5
+Sep 13 05:56:50 sun8i user.warn kernel: [30381.922738] [lds]: cmd: 10, value: 30000.
+Sep 13 05:56:50 sun8i user.warn kernel: [30381.922787] [lds]: cmd: 13, value: 20000.
+Sep 13 05:56:50 sun8i user.warn kernel: [30381.922804] [lds]: LDS_IOCTL_APP_START init duty_ns 500/50000.
+Sep 13 05:56:50 sun8i user.warn kernel: [30381.923098] [lds]: lds_pwm_enable pwm 0
+Sep 13 05:56:50 sun8i user.info kernel: [30382.128137] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:56:50 sun8i user.debug kernel: [30382.178876] compass [qmcX983] 183 selftest Timeout, Status register is ( 1)
+Sep 13 05:56:50 sun8i user.debug kernel: [30382.178914] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:56:50 sun8i user.debug kernel: [30382.192045] compass [qmcX983] 491 compass id: 5
+Sep 13 05:56:50 sun8i user.debug kernel: [30382.192088] compass [qmcX983] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 05:56:50 sun8i user.debug kernel: [30382.192113] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:56:50 sun8i user.debug kernel: [30382.199231] compass [qmcX983] 491 compass id: 5
+Sep 13 05:56:50 sun8i user.debug kernel: [30382.845474] compass [qmcX983_2] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 05:56:51 sun8i user.warn kernel: [30382.920039] [lds]: lds timer out 1000, step 300, current duty 100
+Sep 13 05:56:51 sun8i user.warn kernel: [30382.937919] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30382.937942] [lds]: lds_report_event: 1, 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30382.961033] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30382.961057] [lds]: lds_report_event: 1, 10
+Sep 13 05:56:51 sun8i user.warn kernel: [30382.984177] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30382.984200] [lds]: lds_report_event: 1, 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.007308] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.007330] [lds]: lds_report_event: 1, 10
+Sep 13 05:56:51 sun8i user.debug kernel: [30383.024512] compass [qmcX983] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.030426] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.030448] [lds]: lds_report_event: 1, 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.053557] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.053580] [lds]: lds_report_event: 1, 10
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.076685] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.076708] [lds]: lds_report_event: 1, 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.099956] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.099985] [lds]: lds_report_event: 1, 10
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.123109] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.123136] [lds]: lds_report_event: 1, 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.146237] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:56:51 sun8i user.warn kernel: [30383.146264] [lds]: lds_report_event: 1, 10
+Sep 13 05:57:37 sun8i user.debug kernel: [30429.007729] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 05:57:37 sun8i user.debug kernel: [30429.007846] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 05:57:37 sun8i user.debug kernel: [30429.007941] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 05:57:37 sun8i user.debug kernel: [30429.008082] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 05:57:37 sun8i user.info kernel: [30429.008782] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:57:37 sun8i user.warn kernel: [30429.023070] [lds]: cmd: 14, value: 0.
+Sep 13 05:57:37 sun8i user.warn kernel: [30429.023095] [lds]: speed: 29917, duty: 3575
+Sep 13 05:57:37 sun8i user.warn kernel: [30429.023187] [lds]: lds_pwm_disable pwm 0
+Sep 13 05:57:37 sun8i user.debug kernel: [30429.140120] compass [qmcX983] 932 qmcX983_release
+Sep 13 05:57:37 sun8i user.debug kernel: [30429.190107] compass [qmcX983_2] 932 qmcX983_release
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.704245] compass [qmcX983_2] 893 qmcX983_open
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.709892] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.717010] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.767864] compass [qmcX983_2] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.780112] compass [qmcX983] 893 qmcX983_open
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.780132] compass [qmcX983_2] 948 enter qmcX983_ioctl: 16
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.780269] compass [qmcX983_2] 948 enter qmcX983_ioctl: 20
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.780296] compass [qmcX983_2] 948 enter qmcX983_ioctl: 18
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.780322] compass [qmcX983_2] 948 enter qmcX983_ioctl: 25
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.785162] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.792704] compass [qmcX983] 491 compass id: 5
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.806180] compass [qmcX983_2] 183 selftest Timeout, Status register is ( 5)
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.806209] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.813352] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.813383] compass [qmcX983_2] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.813408] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.820930] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.844966] compass [qmcX983] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.856424] compass [qmcX983] 948 enter qmcX983_ioctl: 16
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.856473] compass [qmcX983] 948 enter qmcX983_ioctl: 20
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.856498] compass [qmcX983] 948 enter qmcX983_ioctl: 18
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.856523] compass [qmcX983] 948 enter qmcX983_ioctl: 25
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.878818] compass [qmcX983] 183 selftest Timeout, Status register is ( 5)
+Sep 13 05:57:50 sun8i user.debug kernel: [30442.878847] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:57:51 sun8i user.debug kernel: [30442.887706] compass [qmcX983] 491 compass id: 5
+Sep 13 05:57:51 sun8i user.debug kernel: [30442.887731] compass [qmcX983] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 05:57:51 sun8i user.debug kernel: [30442.887755] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:57:51 sun8i user.debug kernel: [30442.895286] compass [qmcX983] 491 compass id: 5
+Sep 13 05:57:51 sun8i user.warn kernel: [30442.962698] [lds]: cmd: 10, value: 30000.
+Sep 13 05:57:51 sun8i user.warn kernel: [30442.962748] [lds]: cmd: 13, value: 20000.
+Sep 13 05:57:51 sun8i user.warn kernel: [30442.962765] [lds]: LDS_IOCTL_APP_START init duty_ns 500/50000.
+Sep 13 05:57:51 sun8i user.warn kernel: [30442.962875] [lds]: lds_pwm_enable pwm 0
+Sep 13 05:57:51 sun8i user.info kernel: [30443.161725] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:57:51 sun8i user.debug kernel: [30443.795216] compass [qmcX983_2] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 05:57:52 sun8i user.debug kernel: [30443.914476] compass [qmcX983] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 05:57:52 sun8i user.warn kernel: [30443.960044] [lds]: lds timer out 1000, step 300, current duty 100
+Sep 13 05:57:52 sun8i user.warn kernel: [30443.970816] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30443.970838] [lds]: lds_report_event: 1, 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30443.993936] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30443.993960] [lds]: lds_report_event: 1, 10
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.017070] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.017094] [lds]: lds_report_event: 1, 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.040191] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.040214] [lds]: lds_report_event: 1, 10
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.063310] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.063333] [lds]: lds_report_event: 1, 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.086426] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.086449] [lds]: lds_report_event: 1, 10
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.109583] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.109611] [lds]: lds_report_event: 1, 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.132724] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.132753] [lds]: lds_report_event: 1, 10
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.155856] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.155881] [lds]: lds_report_event: 1, 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.179238] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.179286] [lds]: lds_report_event: 1, 10
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.202428] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:57:52 sun8i user.warn kernel: [30444.202458] [lds]: lds_report_event: 1, 0
+Sep 13 05:58:38 sun8i user.info kernel: [30490.034333] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:58:38 sun8i user.debug kernel: [30490.042397] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 05:58:38 sun8i user.debug kernel: [30490.042497] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 05:58:38 sun8i user.debug kernel: [30490.042513] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 05:58:38 sun8i user.debug kernel: [30490.042584] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 05:58:38 sun8i user.warn kernel: [30490.065089] [lds]: cmd: 14, value: 0.
+Sep 13 05:58:38 sun8i user.warn kernel: [30490.065112] [lds]: speed: 29901, duty: 3585
+Sep 13 05:58:38 sun8i user.warn kernel: [30490.065202] [lds]: lds_pwm_disable pwm 0
+Sep 13 05:58:38 sun8i user.debug kernel: [30490.160200] compass [qmcX983] 932 qmcX983_release
+Sep 13 05:58:38 sun8i user.debug kernel: [30490.170141] compass [qmcX983_2] 932 qmcX983_release
+Sep 13 05:58:50 sun8i user.debug kernel: [30502.783277] compass [qmcX983_2] 893 qmcX983_open
+Sep 13 05:58:50 sun8i user.debug kernel: [30502.788912] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:58:50 sun8i user.debug kernel: [30502.796016] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:58:50 sun8i user.debug kernel: [30502.846998] compass [qmcX983_2] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 05:58:50 sun8i user.debug kernel: [30502.859688] compass [qmcX983_2] 948 enter qmcX983_ioctl: 16
+Sep 13 05:58:50 sun8i user.debug kernel: [30502.859734] compass [qmcX983_2] 948 enter qmcX983_ioctl: 20
+Sep 13 05:58:50 sun8i user.debug kernel: [30502.859760] compass [qmcX983_2] 948 enter qmcX983_ioctl: 18
+Sep 13 05:58:50 sun8i user.debug kernel: [30502.859784] compass [qmcX983_2] 948 enter qmcX983_ioctl: 25
+Sep 13 05:58:50 sun8i user.debug kernel: [30502.876309] compass [qmcX983_2] 183 selftest Timeout, Status register is ( 5)
+Sep 13 05:58:50 sun8i user.debug kernel: [30502.876340] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:58:51 sun8i user.debug kernel: [30502.883482] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:58:51 sun8i user.debug kernel: [30502.883511] compass [qmcX983_2] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 05:58:51 sun8i user.debug kernel: [30502.883536] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 05:58:51 sun8i user.debug kernel: [30502.890693] compass [qmcX983_2] 491 compass id: 5
+Sep 13 05:58:51 sun8i user.debug kernel: [30502.910235] compass [qmcX983] 893 qmcX983_open
+Sep 13 05:58:51 sun8i user.debug kernel: [30502.915266] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:58:51 sun8i user.debug kernel: [30502.924091] compass [qmcX983] 491 compass id: 5
+Sep 13 05:58:51 sun8i user.debug kernel: [30502.976175] compass [qmcX983] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 05:58:51 sun8i user.debug kernel: [30502.988873] compass [qmcX983] 948 enter qmcX983_ioctl: 16
+Sep 13 05:58:51 sun8i user.debug kernel: [30502.988923] compass [qmcX983] 948 enter qmcX983_ioctl: 20
+Sep 13 05:58:51 sun8i user.debug kernel: [30502.988948] compass [qmcX983] 948 enter qmcX983_ioctl: 18
+Sep 13 05:58:51 sun8i user.debug kernel: [30502.988973] compass [qmcX983] 948 enter qmcX983_ioctl: 25
+Sep 13 05:58:51 sun8i user.debug kernel: [30503.007197] compass [qmcX983] 183 selftest Timeout, Status register is ( 5)
+Sep 13 05:58:51 sun8i user.debug kernel: [30503.007224] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:58:51 sun8i user.debug kernel: [30503.016197] compass [qmcX983] 491 compass id: 5
+Sep 13 05:58:51 sun8i user.debug kernel: [30503.016220] compass [qmcX983] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 05:58:51 sun8i user.debug kernel: [30503.016252] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 05:58:51 sun8i user.debug kernel: [30503.024237] compass [qmcX983] 491 compass id: 5
+Sep 13 05:58:51 sun8i user.warn kernel: [30503.062784] [lds]: cmd: 10, value: 30000.
+Sep 13 05:58:51 sun8i user.warn kernel: [30503.062829] [lds]: cmd: 13, value: 20000.
+Sep 13 05:58:51 sun8i user.warn kernel: [30503.062845] [lds]: LDS_IOCTL_APP_START init duty_ns 500/50000.
+Sep 13 05:58:51 sun8i user.warn kernel: [30503.062955] [lds]: lds_pwm_enable pwm 0
+Sep 13 05:58:51 sun8i user.info kernel: [30503.252103] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:58:51 sun8i user.debug kernel: [30503.875239] compass [qmcX983_2] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 05:58:52 sun8i user.debug kernel: [30504.034507] compass [qmcX983] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 05:58:52 sun8i user.warn kernel: [30504.060032] [lds]: lds timer out 1000, step 300, current duty 100
+Sep 13 05:58:52 sun8i user.warn kernel: [30504.069056] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:58:52 sun8i user.warn kernel: [30504.069078] [lds]: lds_report_event: 1, 10
+Sep 13 05:58:52 sun8i user.warn kernel: [30504.092258] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:58:52 sun8i user.warn kernel: [30504.092291] [lds]: lds_report_event: 1, 0
+Sep 13 05:58:52 sun8i user.warn kernel: [30504.115375] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:58:52 sun8i user.warn kernel: [30504.115405] [lds]: lds_report_event: 1, 10
+Sep 13 05:58:52 sun8i user.warn kernel: [30504.138502] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:58:52 sun8i user.warn kernel: [30504.138528] [lds]: lds_report_event: 1, 0
+Sep 13 05:58:52 sun8i user.warn kernel: [30504.161623] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:58:52 sun8i user.warn kernel: [30504.161647] [lds]: lds_report_event: 1, 10
+Sep 13 05:58:52 sun8i user.warn kernel: [30504.184753] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 05:58:52 sun8i user.warn kernel: [30504.184777] [lds]: lds_report_event: 1, 0
+Sep 13 05:59:33 sun8i user.warn kernel: [30545.380108] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:16,rx_unicast:11)
+Sep 13 05:59:38 sun8i user.info kernel: [30550.163627] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 05:59:38 sun8i user.debug kernel: [30550.165662] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 05:59:38 sun8i user.debug kernel: [30550.165743] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 05:59:38 sun8i user.debug kernel: [30550.165754] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 05:59:38 sun8i user.debug kernel: [30550.165816] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 05:59:38 sun8i user.warn kernel: [30550.183286] [lds]: cmd: 14, value: 0.
+Sep 13 05:59:38 sun8i user.warn kernel: [30550.183306] [lds]: speed: 29905, duty: 3595
+Sep 13 05:59:38 sun8i user.warn kernel: [30550.183379] [lds]: lds_pwm_disable pwm 0
+Sep 13 05:59:38 sun8i user.debug kernel: [30550.250199] compass [qmcX983] 932 qmcX983_release
+Sep 13 05:59:38 sun8i user.debug kernel: [30550.280135] compass [qmcX983_2] 932 qmcX983_release
+Sep 13 06:00:17 sun8i user.warn kernel: [30589.380133] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:13,rx_unicast:15)
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.243623] compass [qmcX983_2] 893 qmcX983_open
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.249279] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.256379] compass [qmcX983_2] 491 compass id: 5
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.307224] compass [qmcX983_2] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.319913] compass [qmcX983] 893 qmcX983_open
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.319933] compass [qmcX983_2] 948 enter qmcX983_ioctl: 16
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.319974] compass [qmcX983_2] 948 enter qmcX983_ioctl: 20
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.320000] compass [qmcX983_2] 948 enter qmcX983_ioctl: 18
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.320069] compass [qmcX983_2] 948 enter qmcX983_ioctl: 25
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.324967] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.332869] compass [qmcX983] 491 compass id: 5
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.346577] compass [qmcX983_2] 183 selftest Timeout, Status register is ( 5)
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.346607] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.353631] compass [qmcX983_2] 491 compass id: 5
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.353655] compass [qmcX983_2] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.353678] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.360808] compass [qmcX983_2] 491 compass id: 5
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.385274] compass [qmcX983] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.397054] compass [qmcX983] 948 enter qmcX983_ioctl: 16
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.397103] compass [qmcX983] 948 enter qmcX983_ioctl: 20
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.397128] compass [qmcX983] 948 enter qmcX983_ioctl: 18
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.397152] compass [qmcX983] 948 enter qmcX983_ioctl: 25
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.416642] compass [qmcX983] 183 selftest Timeout, Status register is ( 5)
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.416669] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.424141] compass [qmcX983] 491 compass id: 5
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.424166] compass [qmcX983] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.424189] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 06:00:44 sun8i user.debug kernel: [30616.433557] compass [qmcX983] 491 compass id: 5
+Sep 13 06:00:44 sun8i user.warn kernel: [30616.463636] [lds]: cmd: 10, value: 30000.
+Sep 13 06:00:44 sun8i user.warn kernel: [30616.463682] [lds]: cmd: 13, value: 20000.
+Sep 13 06:00:44 sun8i user.warn kernel: [30616.463699] [lds]: LDS_IOCTL_APP_START init duty_ns 500/50000.
+Sep 13 06:00:44 sun8i user.warn kernel: [30616.463996] [lds]: lds_pwm_enable pwm 0
+Sep 13 06:00:44 sun8i user.info kernel: [30616.668269] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:00:45 sun8i user.debug kernel: [30617.375173] compass [qmcX983_2] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.460034] [lds]: lds timer out 1000, step 300, current duty 100
+Sep 13 06:00:45 sun8i user.debug kernel: [30617.474412] compass [qmcX983] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.481877] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.481899] [lds]: lds_report_event: 1, 10
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.505006] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.505029] [lds]: lds_report_event: 1, 0
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.528128] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.528151] [lds]: lds_report_event: 1, 10
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.551253] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.551276] [lds]: lds_report_event: 1, 0
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.574370] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.574394] [lds]: lds_report_event: 1, 10
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.597481] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.597503] [lds]: lds_report_event: 1, 0
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.620603] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:00:45 sun8i user.warn kernel: [30617.620626] [lds]: lds_report_event: 1, 10
+Sep 13 06:01:27 sun8i user.warn kernel: [30659.380102] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:14,rx_unicast:8)
+Sep 13 06:01:31 sun8i user.info kernel: [30663.521574] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:01:31 sun8i user.debug kernel: [30663.526010] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 06:01:31 sun8i user.debug kernel: [30663.526103] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 06:01:31 sun8i user.debug kernel: [30663.526116] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 06:01:31 sun8i user.debug kernel: [30663.526197] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 06:01:31 sun8i user.warn kernel: [30663.542545] [lds]: cmd: 14, value: 0.
+Sep 13 06:01:31 sun8i user.warn kernel: [30663.542563] [lds]: speed: 29939, duty: 3607
+Sep 13 06:01:31 sun8i user.warn kernel: [30663.542634] [lds]: lds_pwm_disable pwm 0
+Sep 13 06:01:31 sun8i user.debug kernel: [30663.730094] compass [qmcX983] 932 qmcX983_release
+Sep 13 06:01:31 sun8i user.debug kernel: [30663.740098] compass [qmcX983_2] 932 qmcX983_release
+Sep 13 06:02:49 sun8i user.warn kernel: [30741.380129] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:13,rx_unicast:26)
+Sep 13 06:04:31 sun8i user.info kernel: [30843.818340] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:04:33 sun8i user.warn kernel: [30845.380132] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:15,rx_unicast:19)
+Sep 13 06:05:17 sun8i user.warn kernel: [30889.380133] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:4,rx_unicast:22)
+Sep 13 06:07:31 sun8i user.info kernel: [31023.818583] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:08:20 sun8i user.debug kernel: [31071.936668] compass [qmcX983_2] 893 qmcX983_open
+Sep 13 06:08:20 sun8i user.debug kernel: [31071.942310] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 06:08:20 sun8i user.debug kernel: [31071.949422] compass [qmcX983_2] 491 compass id: 5
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.000235] compass [qmcX983_2] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.012938] compass [qmcX983] 893 qmcX983_open
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.012956] compass [qmcX983_2] 948 enter qmcX983_ioctl: 16
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.012997] compass [qmcX983_2] 948 enter qmcX983_ioctl: 20
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.013023] compass [qmcX983_2] 948 enter qmcX983_ioctl: 18
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.013055] compass [qmcX983_2] 948 enter qmcX983_ioctl: 25
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.017983] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.025765] compass [qmcX983] 491 compass id: 5
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.036606] compass [qmcX983_2] 183 selftest Timeout, Status register is ( 5)
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.036638] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.045456] compass [qmcX983_2] 491 compass id: 5
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.045484] compass [qmcX983_2] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.045508] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.052940] compass [qmcX983_2] 491 compass id: 5
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.079110] compass [qmcX983] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.090239] compass [qmcX983] 948 enter qmcX983_ioctl: 16
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.090298] compass [qmcX983] 948 enter qmcX983_ioctl: 20
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.090325] compass [qmcX983] 948 enter qmcX983_ioctl: 18
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.090350] compass [qmcX983] 948 enter qmcX983_ioctl: 25
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.116462] compass [qmcX983] 183 selftest Timeout, Status register is ( 5)
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.116492] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.125187] compass [qmcX983] 491 compass id: 5
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.125215] compass [qmcX983] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.125240] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 06:08:20 sun8i user.debug kernel: [31072.134236] compass [qmcX983] 491 compass id: 5
+Sep 13 06:08:20 sun8i user.warn kernel: [31072.185018] [lds]: cmd: 10, value: 30000.
+Sep 13 06:08:20 sun8i user.warn kernel: [31072.185066] [lds]: cmd: 13, value: 20000.
+Sep 13 06:08:20 sun8i user.warn kernel: [31072.185082] [lds]: LDS_IOCTL_APP_START init duty_ns 500/50000.
+Sep 13 06:08:20 sun8i user.warn kernel: [31072.185186] [lds]: lds_pwm_enable pwm 0
+Sep 13 06:08:20 sun8i user.info kernel: [31072.374261] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:08:21 sun8i user.debug kernel: [31073.065337] compass [qmcX983_2] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 06:08:21 sun8i user.debug kernel: [31073.144728] compass [qmcX983] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.180039] [lds]: lds timer out 1000, step 300, current duty 100
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.187978] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.188000] [lds]: lds_report_event: 1, 0
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.211114] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.211136] [lds]: lds_report_event: 1, 10
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.234234] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.234256] [lds]: lds_report_event: 1, 0
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.257353] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.257376] [lds]: lds_report_event: 1, 10
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.280471] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.280493] [lds]: lds_report_event: 1, 0
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.303600] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.303623] [lds]: lds_report_event: 1, 10
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.326722] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.326745] [lds]: lds_report_event: 1, 0
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.349841] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.349864] [lds]: lds_report_event: 1, 10
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.372958] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:08:21 sun8i user.warn kernel: [31073.372980] [lds]: lds_report_event: 1, 0
+Sep 13 06:09:07 sun8i user.info kernel: [31119.290306] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:09:07 sun8i user.debug kernel: [31119.294690] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 06:09:07 sun8i user.debug kernel: [31119.294780] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 06:09:07 sun8i user.debug kernel: [31119.294790] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 06:09:07 sun8i user.debug kernel: [31119.294857] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 06:09:07 sun8i user.warn kernel: [31119.305614] [lds]: cmd: 14, value: 0.
+Sep 13 06:09:07 sun8i user.warn kernel: [31119.305633] [lds]: speed: 29913, duty: 3598
+Sep 13 06:09:07 sun8i user.warn kernel: [31119.305704] [lds]: lds_pwm_disable pwm 0
+Sep 13 06:09:07 sun8i user.debug kernel: [31119.390100] compass [qmcX983_2] 932 qmcX983_release
+Sep 13 06:09:07 sun8i user.debug kernel: [31119.390113] compass [qmcX983] 932 qmcX983_release
+Sep 13 06:09:45 sun8i user.warn kernel: [31157.380125] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:103,rx_unicast:54)
+Sep 13 06:12:07 sun8i user.info kernel: [31299.586938] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:15:07 sun8i user.info kernel: [31479.587375] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:18:07 sun8i user.info kernel: [31659.587833] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:19:07 sun8i user.warn kernel: [31719.875080] uart_mcu_ioctl:162:get MCU state:wakeup
+Sep 13 06:19:08 sun8i user.warn kernel: [31719.930448] uart_mcu_ioctl:174:set MCU idle output 1
+Sep 13 06:24:09 sun8i user.warn kernel: [32021.380134] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:13,rx_unicast:11)
+Sep 13 06:24:20 sun8i authpriv.info dropbear[8860]: Child connection from 192.168.0.12:61287
+Sep 13 06:24:20 sun8i authpriv.notice dropbear[8860]: Password auth succeeded for 'root' from 192.168.0.12:61287
+Sep 13 06:24:21 sun8i user.warn kernel: [32033.380124] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:88,rx_unicast:84)
+Sep 13 06:24:29 sun8i user.warn kernel: [32041.380114] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:11,rx_unicast:13)
+Sep 13 06:24:47 sun8i user.warn kernel: [32059.380133] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:12,rx_unicast:14)
+Sep 13 06:24:51 sun8i user.warn kernel: [32063.380119] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:11,rx_unicast:10)
+Sep 13 06:24:55 sun8i user.warn kernel: [32066.987404] uart_mcu_ioctl:184:set MCU wakeup output 0
+Sep 13 06:24:55 sun8i user.warn kernel: [32066.987439] uart_mcu_ioctl:187:need msleep to wait for mcu wake
+Sep 13 06:24:55 sun8i user.warn kernel: [32067.100878] axp22_mfd_irq_work: 2000020000:600080cf6c
+Sep 13 06:24:55 sun8i user.warn kernel: [32067.102435] axp22_mfd_irq_work: 20000:600080cf6c
+Sep 13 06:24:55 sun8i user.warn kernel: [32067.174731] axp22_mfd_irq_work: 4000020000:600080cf6c
+Sep 13 06:24:55 sun8i user.warn kernel: [32067.175128] axp22_mfd_irq_work: 20000:600080cf6c
+Sep 13 06:24:55 sun8i user.debug kernel: [32067.790376] compass [qmcX983_2] 893 qmcX983_open
+Sep 13 06:24:55 sun8i user.debug kernel: [32067.796018] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 06:24:55 sun8i user.debug kernel: [32067.803077] compass [qmcX983_2] 491 compass id: 5
+Sep 13 06:24:55 sun8i user.debug kernel: [32067.853807] compass [qmcX983_2] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 06:24:55 sun8i user.debug kernel: [32067.866497] compass [qmcX983] 893 qmcX983_open
+Sep 13 06:24:55 sun8i user.debug kernel: [32067.866516] compass [qmcX983_2] 948 enter qmcX983_ioctl: 16
+Sep 13 06:24:55 sun8i user.debug kernel: [32067.866556] compass [qmcX983_2] 948 enter qmcX983_ioctl: 20
+Sep 13 06:24:55 sun8i user.debug kernel: [32067.866582] compass [qmcX983_2] 948 enter qmcX983_ioctl: 18
+Sep 13 06:24:55 sun8i user.debug kernel: [32067.866607] compass [qmcX983_2] 948 enter qmcX983_ioctl: 25
+Sep 13 06:24:55 sun8i user.debug kernel: [32067.871548] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 06:24:55 sun8i user.debug kernel: [32067.879228] compass [qmcX983] 491 compass id: 5
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.886617] compass [qmcX983_2] 183 selftest Timeout, Status register is ( 5)
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.886642] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.893738] compass [qmcX983_2] 491 compass id: 5
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.893763] compass [qmcX983_2] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.893787] compass [qmcX983_2] 700 qmcX983_reset_check E
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.901058] compass [qmcX983_2] 491 compass id: 5
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.931622] compass [qmcX983] 644 skip first 6 data, need_to_skip_data=0
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.944724] compass [qmcX983] 948 enter qmcX983_ioctl: 16
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.944768] compass [qmcX983] 948 enter qmcX983_ioctl: 20
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.944793] compass [qmcX983] 948 enter qmcX983_ioctl: 18
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.944818] compass [qmcX983] 948 enter qmcX983_ioctl: 25
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.967213] compass [qmcX983] 183 selftest Timeout, Status register is ( 5)
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.967239] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.976573] compass [qmcX983] 491 compass id: 5
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.976601] compass [qmcX983] 856 qmcX983_input_func qmcX983_reset_check,  qmcX983_read_mag_error_count=1
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.976625] compass [qmcX983] 700 qmcX983_reset_check E
+Sep 13 06:24:56 sun8i user.debug kernel: [32067.986442] compass [qmcX983] 491 compass id: 5
+Sep 13 06:24:56 sun8i user.warn kernel: [32068.069702] [lds]: cmd: 10, value: 30000.
+Sep 13 06:24:56 sun8i user.warn kernel: [32068.069753] [lds]: cmd: 13, value: 20000.
+Sep 13 06:24:56 sun8i user.warn kernel: [32068.069771] [lds]: LDS_IOCTL_APP_START init duty_ns 500/50000.
+Sep 13 06:24:56 sun8i user.warn kernel: [32068.069883] [lds]: lds_pwm_enable pwm 0
+Sep 13 06:24:56 sun8i user.info kernel: [32068.259841] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:24:57 sun8i user.debug kernel: [32068.885307] compass [qmcX983_2] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 06:24:57 sun8i user.debug kernel: [32068.984529] compass [qmcX983] 268 qmcX983_read_mag_xyz: start_loop_num=50, quit selftest mode ...
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.060036] [lds]: lds timer out 1000, step 300, current duty 100
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.075991] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.076015] [lds]: lds_report_event: 1, 10
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.099169] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.099197] [lds]: lds_report_event: 1, 0
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.122301] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.122328] [lds]: lds_report_event: 1, 10
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.145434] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.145460] [lds]: lds_report_event: 1, 0
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.168553] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.168577] [lds]: lds_report_event: 1, 10
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.191702] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.191726] [lds]: lds_report_event: 1, 0
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.214825] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.214848] [lds]: lds_report_event: 1, 10
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.237940] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.237963] [lds]: lds_report_event: 1, 0
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.261058] [lds]: lds state: 6, interrupt num: 0, int thre: 0
+Sep 13 06:24:57 sun8i user.warn kernel: [32069.261081] [lds]: lds_report_event: 1, 10
+Sep 13 06:25:15 sun8i user.warn kernel: [32087.380109] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:17,rx_unicast:9)
+Sep 13 06:25:35 sun8i user.warn kernel: [32107.380138] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:12,rx_unicast:14)
+Sep 13 06:25:43 sun8i user.info kernel: [32115.025126] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:25:43 sun8i user.debug kernel: [32115.028551] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 06:25:43 sun8i user.debug kernel: [32115.028661] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 06:25:43 sun8i user.debug kernel: [32115.028705] compass [qmcX983_2] 948 enter qmcX983_ioctl: 26
+Sep 13 06:25:43 sun8i user.debug kernel: [32115.028745] compass [qmcX983] 948 enter qmcX983_ioctl: 26
+Sep 13 06:25:43 sun8i user.warn kernel: [32115.033081] [lds]: cmd: 14, value: 0.
+Sep 13 06:25:43 sun8i user.warn kernel: [32115.033107] [lds]: speed: 29878, duty: 3586
+Sep 13 06:25:43 sun8i user.warn kernel: [32115.033201] [lds]: lds_pwm_disable pwm 0
+Sep 13 06:25:43 sun8i user.debug kernel: [32115.130188] compass [qmcX983] 932 qmcX983_release
+Sep 13 06:25:43 sun8i user.debug kernel: [32115.150182] compass [qmcX983_2] 932 qmcX983_release
+Sep 13 06:25:47 sun8i user.warn kernel: [32119.380127] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:12,rx_unicast:12)
+Sep 13 06:26:59 sun8i user.warn kernel: [32191.380138] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:18,rx_unicast:19)
+Sep 13 06:28:43 sun8i user.info kernel: [32295.321291] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:31:43 sun8i user.info kernel: [32475.321682] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:34:43 sun8i user.info kernel: [32655.322190] sndpcm_perpare,l:1746,codec_speaker_headset_earpiece_en:1
+Sep 13 06:35:43 sun8i user.warn kernel: [32715.609399] uart_mcu_ioctl:162:get MCU state:wakeup
+Sep 13 06:35:43 sun8i user.warn kernel: [32715.664682] uart_mcu_ioctl:174:set MCU idle output 1
+Sep 13 06:45:37 sun8i authpriv.info dropbear[26120]: Exit (root) from <192.168.0.12:50428>: Error reading: Connection reset by peer
+Sep 13 06:45:37 sun8i authpriv.warn dropbear[26120]: syslogin_perform_logout: logout(pts/0) returned an error: No such file or directory
+Sep 13 06:45:37 sun8i authpriv.info dropbear[28631]: Exit (root) from <192.168.0.12:52197>: Error reading: Connection reset by peer
+Sep 13 06:45:37 sun8i authpriv.info dropbear[26138]: Exit (root) from <192.168.0.12:50449>: Error reading: Connection reset by peer
+Sep 13 06:45:37 sun8i authpriv.info dropbear[8860]: Exit (root) from <192.168.0.12:61287>: Error reading: Connection reset by peer
+Sep 13 08:50:57 sun8i user.warn kernel: [40829.402553] RTW: issue_nulldata(wlan0) to 20:98:d8:**:**:**, ch:9, 3/3 in 20 ms
+Sep 13 08:51:29 sun8i user.warn kernel: [40861.397574] RTW: issue_nulldata(wlan0) to 20:98:d8:**:**:**, ch:9, 3/3 in 10 ms
+Sep 13 08:58:25 sun8i user.warn kernel: [41277.401967] RTW: issue_nulldata(wlan0) to 20:98:d8:**:**:**, ch:9, 3/3 in 20 ms
+Sep 13 09:08:33 sun8i user.warn kernel: [41885.396742] RTW: issue_nulldata(wlan0) to 20:98:d8:**:**:**, ch:9, 3/3 in 10 ms
+Sep 13 09:09:05 sun8i user.warn kernel: [41917.399243] RTW: issue_nulldata(wlan0) to 20:98:d8:**:**:**, ch:9, 3/3 in 10 ms
+Sep 13 09:30:46 sun8i daemon.info udhcpc[745]: Sending renew...
+Sep 13 09:30:46 sun8i daemon.info udhcpc[745]: Lease of 192.168.0.11 obtained, lease time 28800
+Sep 13 09:30:46 sun8i daemon.info udhcpc[747]: Sending renew...
+Sep 13 09:30:46 sun8i daemon.info udhcpc[747]: Lease of 192.168.0.11 obtained, lease time 28800
+Sep 13 10:04:43 sun8i user.warn kernel: [45255.380124] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:0,rx_unicast:54)
+Sep 13 10:07:11 sun8i user.warn kernel: [45403.380124] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:28,rx_unicast:33)
+Sep 13 10:09:05 sun8i user.warn kernel: [45517.380115] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:5,rx_unicast:22)
+Sep 13 10:20:05 sun8i user.warn kernel: [46177.380113] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:5,rx_unicast:21)
+Sep 13 10:25:01 sun8i authpriv.info dropbear[8180]: Child connection from 192.168.0.12:51640
+Sep 13 10:25:03 sun8i authpriv.notice dropbear[8180]: Password auth succeeded for 'root' from 192.168.0.12:51640
+Sep 13 10:25:03 sun8i authpriv.warn dropbear[8185]: lastlog_perform_login: Couldn't stat /var/log/lastlog: No such file or directory
+Sep 13 10:25:03 sun8i authpriv.warn dropbear[8185]: lastlog_openseek: /var/log/lastlog is not a file or directory!
+Sep 13 10:25:22 sun8i authpriv.info dropbear[8226]: Child connection from 192.168.0.12:51723
+Sep 13 10:25:23 sun8i user.warn kernel: [46495.380185] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:15,rx_unicast:22)
+Sep 13 10:25:24 sun8i authpriv.notice dropbear[8226]: Password auth succeeded for 'root' from 192.168.0.12:51723
+Sep 13 10:25:25 sun8i user.warn kernel: [46497.380163] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:67,rx_unicast:73)
+Sep 13 10:26:03 sun8i user.warn kernel: [46535.380148] RTW: traffic_status_watchdog(wlan0) acqiure wake_lock for 4500 ms(tx:12,rx_unicast:14)
